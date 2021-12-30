@@ -12,6 +12,6 @@ In the coming weeks the following smart contracts will be created:
 
 
 
-Loci Bell growth tokens are secured by collateral in 3 categories: DeFi properties, commercial residential, and commercial multifamily real estate for rent.
+Loci Bell growth tokens are secured by collateral in 3 categories: software property, commercial residential, and commercial multifamily real estate for rent.
 
 
