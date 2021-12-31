@@ -4,7 +4,7 @@ The Loci Mutual hyper-DAO is a DAO for all DAOs, creators, and participants, pro
 
 ## Loci Mutual expands access to cost effecitive Texas housing.
 
-DAO associates engage the hyper-DAO in 3 ways:
+Associates engage Loci Mutual in 3 ways:
 
 * Utilize Loci infrastructure and fiat cashier system for spending, capital growth, and access to parallel DeFi and metaverse systems
 * Produce, direct, and manage Texas real estate for DAO mutual ownership and secondary trading by direct housing investors
