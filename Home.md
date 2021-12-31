@@ -1,5 +1,5 @@
 # Loci Mutual is a commercial residential real estate DAO
-Loci Mutual is a [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Integrated-Components) owned and operated by real estate producers, property owners, residential property managers, and residents. The DAO provides a unique bridge to Texas real estate shared with users of emerging parallel systems: web3, metaverse, and dapps. 
+Loci Mutual is a [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Integrated-Components) owned and operated by real estate producers, property owners, residential property managers, and residents. The DAO provides a unique bridge to Texas real estate shared with US and non-US users of emerging parallel systems: web3, metaverse, and dapps. 
 
 
 ## Mission: expand access to cost effecitive Texas housing
