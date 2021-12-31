@@ -1,5 +1,5 @@
 # Loci Mutual is a hyper-DAO 
-The Loci Mutual hyper-DAO is a DAO for all DAOs, creaters, and participants, providing a safe port to web3, metaverse, and DeFi users.
+The Loci Mutual hyper-DAO is a DAO for all DAOs, creators, and participants, providing a safe port to web3, metaverse, and DeFi users.
 
 
 ## Loci Mutual expands access to cost effecitive Texas housing.
