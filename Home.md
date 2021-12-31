@@ -1,5 +1,5 @@
 # Loci Mutual is a superDAO 
-Loci Mutual is a DAO for DAOs, creators, and participants, providing a unique bridge to parallel web3, metaverse, and DeFi systems.
+Loci Mutual is a DAO for DAOs, creators, and participants, providing a unique bridge to parallel web3, metaverse, and dapps. Loci Mutual is home to a gasless marketplace for dapps including the LG voting token, Loci USD and commercial residential real estate tokens.
 
 
 ## Simple mission: expand access to cost effecitive Texas housing and good food
