@@ -2,7 +2,7 @@
 Loci Mutual is a DAO for DAOs, creators, and participants, providing a unique bridge to parallel web3, metaverse, and DeFi systems.
 
 
-## Loci Mutual has a simple mission: expand access to cost effecitive Texas housing and good food to everyone everywhere.
+## Simple mission: expand access to cost effecitive Texas housing and good food to everyone everywhere.
 
 Loci Mutual participants are associates. Loci Associates engage the superDAO in 3 ways:
 
