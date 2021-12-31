@@ -1,0 +1,1 @@
+The Loci GLOBAL smart contract governs the property and income of the DAO.
