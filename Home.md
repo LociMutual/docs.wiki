@@ -1,13 +1,13 @@
 # Loci Mutual is a superDAO 
-Loci Mutual is a DAO for DAOs, creators, and participants, providing a unique bridge to parallel web3, metaverse, and dapps. Loci Mutual is home to a gasless marketplace for dapps including the LG voting token, Loci USD and commercial residential real estate tokens.
+Loci Mutual is a DAO for DAOs, creators, and participants, providing a unique bridge to parallel web3, metaverse, and dapps. 
 
 
-## Simple mission: expand access to cost effecitive Texas housing and good food
+## Simple mission: expand access to cost effecitive Texas housing by creating a gasless marketplace for dapps including a DAO voting token (LG), mutual property system, commercial mortage-backed tokens secured by mutual property including (USD, real estate, and software property).
 
-Mutual participants first become mutual associates. Mutual associates engage the superDAO in 4 essential ways:
+Individual participants first become Loci associates to enjoy its mutual protection. Associates engage Loci Mutual in 4 essential ways:
 
-* Non-financial spending, direct investing, and parallel systems bridge
-* Produce, direct, manage Texas real estate for DAO associates
-* Create secondary liquidity for semi-liquid tokens secured by illiquid real estate
-* Reside in a home or multifamily communities owned commercially by Loci Mutual
+* Non-financial spending, direct investing, and as a bridge to parallel systems
+* Produce, direct, manage Texas real estate for the long term benefit of DAO associates
+* Create liquidity for real estate tokens (pieces) secured by illiquid real estate (whole)
+* Build mutual equity by residing in a mutual home or multifamily community financed commercially by Loci Mutual associates
 
