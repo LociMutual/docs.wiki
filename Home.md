@@ -1,4 +1,4 @@
-# Loci Mutual is a DAO governed by smart contract using withTally
+# Loci Mutual is a mutual real estate DAO
 Loci Mutual is a [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Integrated-Components) for real estate producers, property owners, managers, and individuals providing a unique bridge to parallel systems: web3, metaverse, and dapps. 
 
 
