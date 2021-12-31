@@ -8,8 +8,8 @@ Loci Mutual is a DAO for DAOs, creators, and participants, providing a unique br
 
 Individual participants first become Loci associates to enjoy its mutual protection. Associates engage Loci Mutual in 4 essential ways:
 
-* Non-financial spending, direct investing, and as a bridge to parallel systems
-* Produce, direct, manage Texas real estate for the long term benefit of DAO associates
-* Create liquidity for real estate tokens (pieces) secured by illiquid real estate (whole)
-* Build mutual equity by residing in a mutual home or multifamily community financed commercially by Loci Mutual associates
+* As bridge to parallel systems powering non-financial spending, and private investing
+* Produce, direct, or manage Texas real estate for DAO associates
+* Provide liquidity for real estate tokens (pieces) secured by illiquid real estate (whole)
+* Build mutual equity living in a Loci home or multifamily community financed with CMBT proceeds
 
