@@ -1,5 +1,5 @@
 # Loci Mutual is a DAO building empathetic systems
-Loci Mutual is a DAO for DAOs, creators, managers, and individuals providing a unique bridge to parallel systems: web3, metaverse, and dapps. 
+Loci Mutual is a DAO for real estate producers, property owners, managers, and individuals providing a unique bridge to parallel systems: web3, metaverse, and dapps. 
 
 
 ## Mission: expand access to cost effecitive Texas housing
