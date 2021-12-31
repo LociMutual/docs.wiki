@@ -8,5 +8,5 @@ Mutual participants first become mutual associates. Mutual associates engage the
 
 * Utilize Loci infrastructure and fiat cashiers for commercial spending, direct capital deployment, and parallel systems bridge
 * Produce, direct, manage Texas real estate for DAO associates, create secondary liquidity for semi-liquid tokens secured by illiquid real estate
-* Reside in a home or multifamily communities owned commercially by the hyper-DAO
+* Reside in a home or multifamily communities owned commercially by Loci Mutual
 
