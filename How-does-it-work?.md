@@ -1,4 +1,4 @@
-Loci Mutual is a superDAO composed from the following components:
+Loci Mutual is a superDAO composed of integral components:
 
 * Association of individuals (unincorporated)
 * Texas corporation, sole DAO borrower, mutual owner of DAO property
