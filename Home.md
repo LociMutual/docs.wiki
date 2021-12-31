@@ -1,8 +1,7 @@
-Welcome to the Loci Mutual docs wiki!
+Welcome to Loci Mutual, a commercial residential real estate DAO for everyone everywhere.
 
-Loci Mutual is a commercial residential real estate DAO for everyone everywhere.
 
-In the coming weeks the following smart contracts will be created:
+In the coming weeks the following smart contracts will be created for mutual DAO associates:
 
 * Loci USD: stable contract minted with fiat USD and stable tokens like USDT, USDC, and DAI.
 
