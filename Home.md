@@ -4,7 +4,7 @@ Loci Mutual is a DAO for DAOs, creators, and participants, providing a unique br
 
 ## Simple mission: expand access to cost effecitive Texas housing
 
-### Create a gasless marketplace for a DAO voting token (LG) and the Loci Mutual CMBTs (commercial mortgage-backed tokens) collateralized by mutual property (USD, real estate, and software). Each CMBT indebtedness is recorded wholly with local property records and state lien records.
+### Create a gasless marketplace for a DAO voting token (LG) and the Loci Mutual CMBTs (commercial mortgage-backed tokens) collateralized by mutual property (USD, real estate, and software). 
 
 Individual participants first become Loci associates to enjoy its mutual protection. Associates engage Loci Mutual in 4 essential ways:
 
