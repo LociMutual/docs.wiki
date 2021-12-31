@@ -4,9 +4,10 @@ Loci Mutual is a DAO for DAOs, creators, and participants, providing a unique br
 
 ## Simple mission: expand access to cost effecitive Texas housing and good food
 
-Mutual participants first become mutual associates. Mutual associates engage the superDAO in 3 ways:
+Mutual participants first become mutual associates. Mutual associates engage the superDAO in 4 essential ways:
 
 * Non-financial spending, direct investing, and parallel systems bridge
-* Produce, direct, manage Texas real estate for DAO associates, create secondary liquidity for semi-liquid tokens secured by illiquid real estate
+* Produce, direct, manage Texas real estate for DAO associates
+* Create secondary liquidity for semi-liquid tokens secured by illiquid real estate
 * Reside in a home or multifamily communities owned commercially by Loci Mutual
 
