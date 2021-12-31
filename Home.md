@@ -13,3 +13,4 @@ Individual participants first become Loci associates to enjoy its mutual protect
 * Provide liquidity for real estate tokens (pieces) secured by illiquid real estate (whole)
 * Build mutual equity living in a Loci home or multifamily community financed with CMBT proceeds
 
+## Governance: DAO is governed by Loci GLOBAL token holders (LG)
