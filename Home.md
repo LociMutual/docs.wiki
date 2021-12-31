@@ -1,4 +1,4 @@
-# Loci Mutual is a superDAO building empathetic systems
+# Loci Mutual is a DAO building empathetic systems
 Loci Mutual is a DAO for DAOs, creators, and participants, providing a unique bridge to parallel web3, metaverse, and dapps. 
 
 
