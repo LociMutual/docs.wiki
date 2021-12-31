@@ -5,13 +5,13 @@ Loci Mutual is a [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Integrated-Comp
 ## Mission: expand access to cost effecitive Texas housing
 
 
-### Method: create a gasless marketplace for [Loci CMBTs](https://github.com/BrazosCC/docs/wiki/Loci-CMBT) (commercial mortgage-backed tokens) collateralized by DAO-owned property (USD, IP assets, commercial residential real estate) 
+### Method: create a gasless marketplace for [Loci CMBTs](https://github.com/BrazosCC/docs/wiki/Loci-CMBT) (commercial mortgage-backed tokens) collateralized by DAO-owned property 
 
-Individual participants first become Loci associates to enjoy its mutual protection. Associates engage Loci Mutual in 4 essential ways:
+Individuals enjoy DAO mutual protection by becoming Loci Associates. Loci Associates engage the DAO in 4 fundamental ways:
 
-* As bridge to parallel systems powering non-financial spending, and private investing
-* Produce, direct, or manage Texas real estate for DAO associates
-* Provide liquidity for real estate tokens (pieces) secured by illiquid real estate (whole)
+* As bridge to parallel systems powering non-financial spending, and private real estate investing
+* Produce, direct, or manage Texas real estate for DAO associates holding Loci CMBTs
+* Provide liquidity for governance and real estate tokens (pieces) secured by illiquid real estate (whole)
 * Build mutual equity living in a Loci home or multifamily community financed with CMBT proceeds
 
 ## Governance: DAO is governed by [Loci GLOBAL](https://github.com/BrazosCC/docs/wiki/Governance-Smart-Contract----Loci-GLOBAL-(LG)) token holders (LG)
