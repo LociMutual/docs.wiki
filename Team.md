@@ -1,6 +1,6 @@
 # Loci Mutual has two founders.
 
-Eric and Jason are united in their quest to create public solutions for life's basics: housing, food, and transporation. After years working in traditional finance and real estate, the pair committed to create a gasless marketplace for spending and capital growth for eveyerone everywhere.
+Eric and Jason united in a quest to uncover decentralized solutions for the basics of life: housing, food, and transporation. After years working in traditional finance and real estate, the pair are determined to create a gasless marketplace for spending and capital growth open to eveyerone everywhere.
 
 
 
