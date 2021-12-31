@@ -1,4 +1,4 @@
-# Loci Mutual has two founders.
+# Real estate and financial technology veterans found Loci Mutual
 
 Eric and Jason united in a quest to uncover decentralized solutions for the basics of life: housing, food, and transporation. After years working in traditional finance and real estate, the pair are determined to create a gasless marketplace for spending and capital growth open to eveyerone everywhere.
 
