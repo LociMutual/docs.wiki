@@ -1,7 +1,7 @@
 # Loci Mutual is composed of integral components:
 
 * Association of individuals (unincorporated)
-* Mutual entities devoted to Loci associates
+* Mutual entities devoted to associates
 > * Texas corporation, sole DAO borrower, mutual owner of DAO property
 > * Delaware charitable corporation, guarantor of DAO indebtedness, mutual owner of DAO property
 > * Guardian SPE, holds DAO ownership in trust for mutual associates
