@@ -1,6 +1,6 @@
 # Loci Mutual is a commercial residential real estate DAO
 
-The mutual [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by experts [producers, property owners, community organizors, managers, and mutual cashiers] for individual Loci associates.
+The mutual [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by experts [producers, community organizors, managers, and mutual cashiers] for individual Loci associates [residents, sellers, investors].
 
 
 ## Mission: expand access to cost effecitive Texas housing
