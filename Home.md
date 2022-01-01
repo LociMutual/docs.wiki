@@ -10,7 +10,7 @@ Loci Mutual is a [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) own
 Loci Associates engage the DAO in 4 fundamental ways:
 
 * Spend and invest using LG and Loci CMBTs
-* Produce, direct, or manage Loci Mutual real estate
+* Produce, direct, cashier or manage Loci Mutual real estate
 * Provide secondary liquidity to token investors
 * Grow property and mutual equity, reside in a Loci community
 
