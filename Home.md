@@ -12,6 +12,6 @@ Loci Associates engage the DAO in 4 fundamental ways:
 * Spend and invest using LG and Loci CMBTs
 * Produce, direct, or manage Loci Mutual real estate
 * Provide secondary liquidity to token investors
-* Reside in DAO homes and communities
+* Grow property and mutual equity, reside in a Loci community
 
 ## Governance: DAO is governed by [Loci GLOBAL](https://github.com/BrazosCC/docs/wiki/Governance-Smart-Contract----Loci-GLOBAL-(LG)) token holders (LG)
