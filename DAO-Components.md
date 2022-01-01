@@ -1,4 +1,4 @@
-# Loci Mutual is a DAO composed of integral components:
+# Loci Mutual is composed of integral components:
 
 * Association of individuals (unincorporated)
 * Mutual entities devoted to Loci associates
