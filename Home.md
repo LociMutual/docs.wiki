@@ -7,7 +7,7 @@ Loci Mutual is a [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) own
 
 ### Method: create a gasless marketplace for [Loci CMBTs](https://github.com/BrazosCC/docs/wiki/Mortgage-Token:-Loci-CMBT) (commercial mortgage-backed tokens) collateralized by DAO-owned property 
 
-Individuals enjoy DAO mutual protection by becoming Loci Associates. Loci Associates engage the DAO in 4 fundamental ways:
+Loci Associates engage the DAO in 4 fundamental ways:
 
 * Spend and invest using LG and Loci CMBTs
 * Produce, direct, or manage Loci Mutual real estate
