@@ -1,5 +1,8 @@
-# Loci Mutual is composed of integral components:
+# Loci Mutual is composed of integral components
 
+The mutual DAO is composed of smart contracts enacted by US legal entities for the benefit of Loci associates. 
+
+The DAO components include:
 * Association of individuals (unincorporated)
 * Mutual entities devoted to associates
 > * Texas corporation, sole DAO borrower, mutual owner of DAO property
