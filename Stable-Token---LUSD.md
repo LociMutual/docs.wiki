@@ -1,0 +1,1 @@
+Loci USD is minted by DAO associates using USDC, USDT, DAI or participating Loci fiat cashiers.  
