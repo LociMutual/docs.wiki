@@ -6,7 +6,7 @@ Loci Mutual is a [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) own
 ## Mission: expand access to cost effecitive Texas housing
 
 
-### Method: create a [No Gas Marketplace](Https://GitHub.com/BrazosCC/docs/wiki/no-gas-marketplace) for [Loci CMBTs](https://github.com/BrazosCC/docs/wiki/Mortgage-Token:-Loci-CMBT)
+### Method: create a [No Gas Marketplace](Https://GitHub.com/BrazosCC/docs/wiki/no-gas-marketplace) for [Loci CMBTs](https://github.com/BrazosCC/docs/wiki/Mortgage-Token:-Loci-CMBT) featuring LUSD stable tokens 
 
 Loci Associates engage the DAO in 4 fundamental ways:
 
