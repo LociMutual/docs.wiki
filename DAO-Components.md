@@ -1,6 +1,6 @@
 ## Semi-autonomous entities share the DAO governance smart contract, LG or Loci GLOBAL
 
-The mutual DAO is composed of smart contracts enacted by US legal entities for the benefit of Loci associates. 
+The mutual DAO is composed of smart contracts enacted by US legal entities for the benefit of Loci associates everywhere. 
 
 The DAO components include:
 * Association of individuals (unincorporated)
