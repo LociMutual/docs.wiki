@@ -4,7 +4,8 @@ Each token is collateralized using a note, deed of trust, pledge, regulatory agr
 
 Mutual property includes the following categories of assets:
 
-- fiat bank deposits 
-- crypto tokens
-- commercial software and IP
+- fiat bank deposits and crypto tokens (LUSD)
+- commercial software and IP 
 - commercial residential real estate
+
+Each category of property serves as collateral for a particular Loci CMBT. 
