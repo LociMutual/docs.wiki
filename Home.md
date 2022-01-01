@@ -16,4 +16,4 @@ Loci Associates engage the DAO in 4 fundamental ways:
 * Grow property and mutual equity, reside in a Loci community
 
 ## Governance: [Loci GLOBAL](https://github.com/BrazosCC/docs/wiki/Governance-Smart-Contract----Loci-GLOBAL-(LG)) token holders (LG) govern DAO [property](https://github.com/BrazosCC/docs/wiki/DAO-Property) long term
-The purpose and mission of Loci Mutual are codefied in the Loci Program agreement between mutual principals in devotion to the assocation of users.
+The purpose and mission of Loci Mutual are codefied in the [Loci Program](https://github.com/BrazosCC/docs/wiki/Loci-Program-Agreement) agreement between mutual principals in devotion to the assocation of users.
