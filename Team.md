@@ -7,4 +7,4 @@ Eric and Jason united in a quest to uncover decentralized solutions for the basi
 [Eric Newhuis](https://github.com/enewhuis). Architect, parallel systems and DeFi wizard.
 
 
-[Jason Willard](https://twitter.com/jkw_iii). Project leader, real estate developer, accountant.
+[Jason Willard](https://www.linkedin.com/in/jkw-iii/). Project leader, real estate developer, accountant.
