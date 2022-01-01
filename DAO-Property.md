@@ -6,4 +6,5 @@ Mutual property includes the following categories of assets:
 
 - fiat bank deposits 
 - crypto tokens
+- commercial software and IP
 - commercial residential real estate
