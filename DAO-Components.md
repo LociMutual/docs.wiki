@@ -10,4 +10,4 @@
 
 ## Mutual infrastructure
 * Private and open source software owned beneficially by Loci Mutual
-* Smart contracts: [governance token (LG)](https://github.com/BrazosCC/docs/wiki/Governance-Smart-Contract----Loci-GLOBAL-(LG)) and Loci CMBTs secured by mutual property
+* Smart contracts: [governance token (LG)](https://github.com/BrazosCC/docs/wiki/Governance-Token-(LG)) and Loci CMBTs secured by mutual property
