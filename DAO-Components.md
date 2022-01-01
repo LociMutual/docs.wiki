@@ -1,4 +1,4 @@
-# Loci Mutual is composed of integral components
+# Loci Mutual is composed of integral semi-autonomous components sharing a governance smart contract, LG or Loci GLOBAL
 
 The mutual DAO is composed of smart contracts enacted by US legal entities for the benefit of Loci associates. 
 
