@@ -9,9 +9,9 @@ Loci Mutual is a [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) own
 
 Individuals enjoy DAO mutual protection by becoming Loci Associates. Loci Associates engage the DAO in 4 fundamental ways:
 
-* As bridge to parallel systems powering non-financial spending, and private real estate investing
-* Produce, direct, or manage Texas real estate for DAO associates holding Loci CMBTs
-* Provide liquidity for governance and real estate tokens (pieces) secured by illiquid real estate (whole)
-* Build mutual equity living in a Loci home or multifamily community financed with CMBT proceeds
+* Spend and invest using LG and Loci CMBTs
+* Produce, direct, or manage Loci Mutual real estate
+* Provide liquidity to DAO token investors
+* Reside in DAO homes and communities
 
 ## Governance: DAO is governed by [Loci GLOBAL](https://github.com/BrazosCC/docs/wiki/Governance-Smart-Contract----Loci-GLOBAL-(LG)) token holders (LG)
