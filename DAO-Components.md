@@ -14,3 +14,7 @@ The DAO components include:
 ## Mutual infrastructure
 * Private and open source software owned beneficially by Loci Mutual
 * Smart contracts: [governance token (LG)](https://github.com/BrazosCC/docs/wiki/Governance-Token-(LG)) and Loci CMBTs secured by mutual property
+
+## Management systems 
+* My Home Residential, a Texas property manager since 2007, manages real estate for mutual associates 
+* Brazos River Properties, a Texas property manager since 2007, acts as a single mutual cashier for the benefit of all Loci associates 
