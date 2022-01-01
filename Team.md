@@ -1,4 +1,4 @@
-# Veterans of traditional finance and real estate lead Loci Mutual
+# Veterans of traditional finance and real estate
 
 Eric and Jason united in a quest to uncover decentralized solutions for the basics of life: housing, food, and transporation. After years working in traditional finance and real estate, the pair resolved to create a gasless marketplace for spending and capital growth open to eveyerone everywhere.
 
