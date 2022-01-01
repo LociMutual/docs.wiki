@@ -1,4 +1,4 @@
-# Real estate and high speed trading veterans lead Loci Mutual
+# Real estate and high speed trading technologists direct Loci
 
 Eric and Jason united in a quest to uncover decentralized solutions for the basics of life: housing, food, and transporation. After years working in traditional finance and real estate, the pair resolved to create a gasless marketplace for spending and capital growth open to eveyerone everywhere.
 
