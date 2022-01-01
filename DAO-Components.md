@@ -16,5 +16,7 @@ The DAO components include:
 * Smart contracts: [governance token (LG)](https://github.com/BrazosCC/docs/wiki/Governance-Token-(LG)) and Loci CMBTs secured by mutual property
 
 ## Management systems 
+The DAO property owner is a charitable corporation operated by its semi-autonomous management system:
+* Start Construction, a Texas builder since 2006, directs construction of mutual property 
 * My Home Residential, a Texas property manager since 2007, manages real estate for mutual associates 
 * Brazos River Properties, a Texas property manager since 2007, acts as a single mutual cashier for the benefit of all Loci associates 
