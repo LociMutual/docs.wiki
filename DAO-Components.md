@@ -1,7 +1,7 @@
 # Loci Mutual is a DAO composed of integral components:
 
 * Association of individuals (unincorporated)
-* Mutual shell company
+* Mutual entities devoted to Loci associates
 > * Texas corporation, sole DAO borrower, mutual owner of DAO property
 > * Delaware charitable corporation, guarantor of DAO indebtedness, mutual owner of DAO property
 > * Guardian SPE, holds DAO ownership in trust for mutual associates
