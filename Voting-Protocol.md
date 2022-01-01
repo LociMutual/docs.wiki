@@ -1,0 +1,1 @@
+The LG governance token will be administered using withTall.com. 
