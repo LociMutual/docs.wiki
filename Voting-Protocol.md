@@ -1,1 +1,1 @@
-The LG governance token will be administered using withTall.com. 
+The LG governance token will be administered using httpS://withTally.com. 
