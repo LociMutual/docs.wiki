@@ -19,7 +19,7 @@ Loci Mutual is devoted to associates using Loci USD to expand access to cost-eff
 
 Loci Associates engage the DAO in 4 fundamental ways:
 
-* Money users: spend and invest LUSD to hold LG and Loci CMBTs for tax deferred growth
+* Spending power users: spend and invest LUSD to hold LG and Loci CMBTs for tax deferred growth
 * Experts: produce, direct, cashier or manage Loci Mutual real estate
 * Liquidity Providors: risk capital to provide secondary liquidity to token investors
 * Residents: grow individual property and mutual equity building physical Loci communities
