@@ -11,6 +11,6 @@ Mutual property communities are built around front office systems and routines: 
 * Investor relations <br>
 * Trainers <br>
 * Scouts <br>
-* Content strategy and production <br>
+* Content strategists and production <br>
 
 
