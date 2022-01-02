@@ -12,9 +12,9 @@ DAO efficiency gains, all its free cash, are reinvested perpetually in mutual pr
 
 1. Review the association agreement
 1. Create a private wallet at Metamask.io
-1. Use Loci d-apps securely and privately
+1. Use Loci d-apps securely and privately beginning January 11, 2022:
 * > Mint [Loci USD](https://github.com/BrazosCC/docs/wiki/Stable-Token:-LUSD) with USDC, USDT or DAI
-* > LG Auction (starts 1-11-2022) for LUSD
+* > LG Auction for LUSD
 * > Swap Loci USD for Loci Bells, CASATX, and MS160TX
 
 
