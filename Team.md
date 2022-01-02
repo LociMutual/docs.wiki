@@ -1,4 +1,4 @@
-# Veterans of traditional finance and real estate
+# Guided by Veterans of trading technologies and multifamily real estate
 
 Eric and Jason united in a quest to uncover decentralized solutions for the basics of life: housing, food, and transporation. After years working in traditional finance and real estate, the pair resolved to create a gasless marketplace for non-financial spending and real estate mortgage tokens open to eveyerone everywhere.
 
