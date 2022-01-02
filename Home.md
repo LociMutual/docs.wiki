@@ -35,7 +35,7 @@ The purpose and mission of Loci Mutual are codefied in the [Loci Program](https:
 
 ## Semi-autonomous experts direct and manage non-financial cashiers and a decentralized treasury for DAO associates
 
-### The DAO community leaders are diverse, but all are expert:<br>
+### The DAO management participants are diverse, but all are expert:<br>
 Producers: commercial residential plan, design, build <br>
 Liquidity providers: Loci USD and each CMBT will maintain liquidity pools and offer staking rewards<br>
 Community hosts: regional non-US hosts, local county, city, state, and US region<br>
