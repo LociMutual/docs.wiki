@@ -2,14 +2,16 @@
 
 The mutual [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by [multi-category experts](https://github.com/BrazosCC/docs/wiki/Multi-category-Expertise) devoted to individual Loci associates [residents, patrons, property sellers, and token investors].
 
+Loci Mutual is devoted to associates as they use Loci USD to achieve the mission: residents paying rent with LUSD, patrons spending LUSD, merchants collecting LUSD, property selling to Loci Mutual, and stable coin investors acquiring Loci Bells with LUSD.
+
 # Quick Start
 
 1. Review the association agreement
-1. Create a private wallet using Metamask
-1. Use Loci Mutual dapps securely and privately
+1. Create a private wallet at Metamask.io
+1. Use Loci d-apps securely and privately
 * > Mint Loci USD with USDC, USDT or DAI
-* > Participate in the LG Auction (starts 1-11-2022)
-* > Swap LUSD for Loci Bells, CASATX, and MS160TX
+* > LG Auction (starts 1-11-2022) for LUSD
+* > LUSD swapped for Loci Bells, CASATX, and MS160TX
 
 
 ## Mission: expand access to cost-effecitive Texas housing
