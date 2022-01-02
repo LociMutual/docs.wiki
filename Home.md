@@ -30,9 +30,9 @@ Loci Associates representing many personas engage the DAO in 4 fundamental ways:
 * Liquidity Providors: stake capital to create liquidity pools for the benefit of DAO participants
 * Residents: grow individual property and mutual equity with a secured mutual property lease
 
-## Semi-autonomous [experts](https://github.com/BrazosCC/docs/wiki/DAO-Directors-and-Managers) direct and manage non-financial cashiers and a decentralized treasury for DAO associates
+## Semi-autonomous directors manage non-financial cashiers and a decentralized treasury governed by LG holders
 
-### A diverse group of experts serve DAO participants:<br>
+### A diverse group of [experts](https://github.com/BrazosCC/docs/wiki/Directors-and-Managers) serve DAO participants:<br>
 * Commercial residential real estate producers <br>
 * Liquidity providers <br>
 * Community hosts <br>
