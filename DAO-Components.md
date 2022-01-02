@@ -20,4 +20,4 @@ The DAO property owner is a charitable corporation operated by its semi-autonomo
 * Brazos River Ventures, a Texas developer since 2009, directs acquisitions
 * Start Construction, a Texas builder since 2006, directs construction of residential property 
 * My Home Residential, a Texas property manager since 2009, manages real estate for mutual associates
-* Brazos River Properties, a Texas property manager since 2007, acts as a single mutual cashier for the benefit of all Loci associates 
+* Brazos River Properties, a Texas property manager since 2007, cashiers for mutual properties and the benefit Loci associates 
