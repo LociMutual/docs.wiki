@@ -2,6 +2,12 @@
 
 The mutual [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by [multi-category experts](https://github.com/BrazosCC/docs/wiki/Multi-category-Expertise) devoted to Loci associates utilizing mutual systems and tools to protect their spending power.
 
+* Loci Mutual avoids property taxes and other costs by its charitable purpose
+* Loci Mutual limits federal income tax by its charitable purpose
+* CMBTs reduce property-level cash expense by eliminating monthly interest in favor of principal growth daily
+
+All efficiences gained by Loci Mutual are reinvested net of liquidity reserves.
+
 # Quick Start
 
 1. Review the association agreement
