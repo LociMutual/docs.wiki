@@ -23,7 +23,7 @@ Loci Mutual is devoted to associates using Loci USD to expand access to cost-eff
 
 ### Method: DAO associates are building a [No Gas Marketplace](Https://GitHub.com/BrazosCC/docs/wiki/no-gas-marketplace) for [CMBTs](https://github.com/BrazosCC/docs/wiki/Mortgage-Tokens:-CMBTs) and stable tokens 
 
-Loci Associates engage the DAO in 4 fundamental ways:
+Loci Associates representing many personas engage the DAO in 4 fundamental ways:
 
 * Spending power users: spend and invest LUSD to hold LG and Loci CMBTs for tax deferred growth
 * Experts: produce, direct, cashier or manage Loci Mutual real estate
