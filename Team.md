@@ -8,3 +8,8 @@ Eric and Jason united in a quest to uncover decentralized solutions for the basi
 
 
 [Jason Willard](https://www.linkedin.com/in/jkw-iii/). Project leader, real estate developer, accountant.
+
+
+# Loci GLOBAL is available on the Ethereum mainnet
+
+# Skale.Network is the L2 network provider for Loci CMBTs
