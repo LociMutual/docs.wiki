@@ -1,6 +1,6 @@
 # Loci Mutual is a commercial residential real estate DAO
 
-The mutual [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by multi-category experts [producers, liquidity providers, community hosts, trainers, scouts, merchants, managers, and mutual cashiers] devoted to individual Loci associates [residents, patrons, property sellers, and token investors].
+The mutual [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by [multi-category experts](https://github.com/BrazosCC/docs/wiki/Multi-category-Expertise) devoted to individual Loci associates [residents, patrons, property sellers, and token investors].
 
 # Quick Start
 
@@ -26,3 +26,15 @@ Loci Associates engage the DAO in 4 fundamental ways:
 
 ## Governance: [Loci GLOBAL](https://github.com/BrazosCC/docs/wiki/Governance-Token:-LG) token holders (LG) govern DAO [property](https://github.com/BrazosCC/docs/wiki/DAO-Property) long term
 The purpose and mission of Loci Mutual are codefied in the [Loci Program](https://github.com/BrazosCC/docs/wiki/Loci-Program-Agreement) agreement between mutual principals in devotion to the assocation of users.
+
+## Experts direct, manage, and serve as the treasury for Loci Mutual and its individual associates.<br>
+Subject-matter experts organize as a pack, utilizing common systems and tools, to benefit Loci associates as a whole.
+
+### Producers
+### Liquidity providers
+### Community hosts
+### Trainers
+### Scouts
+### Merchants
+### Managers
+### Mutual property cashiers
