@@ -19,7 +19,7 @@ The mutual [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is manage
 
 Loci Associates engage the DAO in 4 fundamental ways:
 
-* Spend and invest using LG and Loci CMBTs
+* Spend and invest using LUSD, LG and Loci CMBTs
 * Produce, direct, cashier or manage Loci Mutual real estate
 * Provide secondary liquidity to token investors
 * Grow property and mutual equity, reside in a Loci community
