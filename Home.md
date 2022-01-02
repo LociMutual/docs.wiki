@@ -19,7 +19,7 @@ DAO efficiency gains, all its free cash, are reinvested perpetually in [mutual p
 
 
 ## Mission: expand access to cost-effecitive Texas housing
-Loci Mutual is devoted to associates using Loci USD to expand access to cost-effective hosuing: residents paying rent with LUSD, patrons spending LUSD, merchants collecting LUSD, property owners selling to the DAO, and stable coin investors swapping for real estate
+Loci Mutual is devoted to associates using Loci USD to expand access to cost-effective hosuing: residents paying rent with LUSD, patrons spending LUSD, merchants collecting LUSD, property owners selling to the DAO, and stable coin investors swapping for real estate tokens.
 
 ### Method: DAO associates are building a [No Gas Marketplace](Https://GitHub.com/BrazosCC/docs/wiki/no-gas-marketplace) for [CMBTs](https://github.com/BrazosCC/docs/wiki/Mortgage-Tokens:-CMBTs) and stable tokens 
 
@@ -34,7 +34,7 @@ Loci Associates representing many personas engage the DAO in 4 fundamental ways:
 
 ### The DAO management participants are diverse, but all are expert:<br>
 * Producers: commercial residential plan, design, build <br>
-* Liquidity providers: Loci USD and each CMBT will maintain liquidity pools and offer staking rewards<br>
+* Liquidity providers: Loci USD and each CMBT will offer staking rewards to create liquidity pools<br>
 * Community hosts: regional non-US hosts, local US county, city, state<br>
 * Trainers: individuals learning to teach users at each level<br>
 * Property Scouts and Wholesalers: real estate acquisitions are people directed and information driven<br>
