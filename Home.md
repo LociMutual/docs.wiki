@@ -6,7 +6,7 @@ The mutual [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is manage
 * Loci Mutual limits federal income tax by its charitable purpose
 * CMBTs reduce property-level cash expense by eliminating monthly interest in favor of principal growth daily
 
-DAO efficiency gains are reinvested in mutual net of all DAO liquidity reserves.
+DAO efficiency gains are reinvested perpetually in mutual property net of all DAO liquidity reserves.
 
 # Quick Start
 
