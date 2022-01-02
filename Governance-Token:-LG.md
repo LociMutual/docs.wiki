@@ -4,7 +4,7 @@ Loci GLOBAL (LG) - Ethereum Multi-class on-chain governance tokens.
 
 ABSTRACT
 
-Multi-class on-chain governance token based on ERC1155, works with withtally.com for proposals and voting, extends Open Zeppelin Solidity framework with ability to declare different voting power weights/classes.  Backwards compatible with ERC20.
+Multi-class on-chain governance token based on ERC1155, works with [withtally.com](https://withtally.com) for proposals and voting, extends Open Zeppelin Solidity framework with ability to declare different voting power weights/classes.  Backwards compatible with ERC20.
 
 BACKGROUND
 
