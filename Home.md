@@ -32,7 +32,7 @@ Loci Associates representing many personas engage the DAO in 4 fundamental ways:
 
 ## Semi-autonomous regional directors manage DAO cashiers and treasury
 
-### A diverse group of [experts](https://github.com/BrazosCC/docs/wiki/Directors-and-Managers) serve DAO participants:<br>
+### Diverse [experts](https://github.com/BrazosCC/docs/wiki/Directors-and-Managers) serve DAO participants:<br>
 * Commercial residential real estate producers <br>
 * Liquidity providers <br>
 * Community hosts <br>
