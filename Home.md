@@ -15,7 +15,7 @@ The mutual [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is manage
 ## Mission: expand access to cost-effecitive Texas housing
 
 
-### Method: create a [No Gas Marketplace](Https://GitHub.com/BrazosCC/docs/wiki/no-gas-marketplace) for [Loci CMBTs](https://github.com/BrazosCC/docs/wiki/Mortgage-Tokens:-CMBTs) and stable tokens 
+### Method: DAO associates are building a [No Gas Marketplace](Https://GitHub.com/BrazosCC/docs/wiki/no-gas-marketplace) for [Loci CMBTs](https://github.com/BrazosCC/docs/wiki/Mortgage-Tokens:-CMBTs) and stable tokens 
 
 Loci Associates engage the DAO in 4 fundamental ways:
 
