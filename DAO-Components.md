@@ -1,5 +1,4 @@
-## Semi-autonomous managers share the governance smart contract, LG or Loci GLOBAL
-
+## Semi-autonomous managers share the governance smart contract (LG)
 The mutual DAO is composed of smart contracts enacted by US legal entities for the benefit of Loci associates everywhere. 
 
 The DAO components include:
