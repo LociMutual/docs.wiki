@@ -10,7 +10,7 @@ DAO systems and token liquidity require back-office expertise and services:
 * Community hosts: regionally focused directors who build community with passion. <br>
 * Investor educators: language and cultural specialists learn to share Loci Mutual under any Sun. <br>
 * Loci Trainers: hands on technologists are curious and happy to teach others, they help with localization too. <br>
-* Mutual Scouts: real estate pros help discover off-market property owned free and clear. <br>
+* Mutual Scouts: real estate pros help discover off-market property for DAO acquisition.<br>
 * Media strategist and producers: story tellers are key to helping communities discover Loci Mutual benefits. <br>
 
 
