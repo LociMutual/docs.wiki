@@ -9,8 +9,8 @@ DAO systems and token liquidity require back-office expertise and services:
 Mutual property communities are built around front office systems and routines: <br>
 * Community hosts <br>
 * Investor education <br>
-* Trainers <br>
-* Scouts <br>
+* Loci Trainers <br>
+* Mutual Scouts <br>
 * Content strategists and creative production <br>
 
 
