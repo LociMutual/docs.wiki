@@ -37,4 +37,4 @@ Loci Associates representing many personas engage the DAO in 4 fundamental ways:
 * Liquidity providers <br>
 * Community hosts <br>
 * Property managers <br>
-* Mutual property cashiers: devoted cashiers serve the mutual property system, accepting fiat, generating Loci USD <br>
+* Mutual property cashiers <br>
