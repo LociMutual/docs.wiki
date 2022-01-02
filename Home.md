@@ -2,6 +2,17 @@
 
 The mutual [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by experts [producers, liquidity providers, community hosts, merchants, managers, and mutual cashiers] for individual Loci associates [residents, patrons, property sellers, and token investors].
 
+# Quick Start
+
+Review the association agreement
+Create a private wallet using Metamask
+Mint Loci USD with USDC, USDT or DAI
+Participate in the LG Auction (starts 1-11-2022)
+Swap LUSD for Loci Bells
+Swap LUSD for CASATX Bells
+Swap LUSD for MS160TX Bells
+
+
 
 ## Mission: expand access to cost-effecitive Texas housing
 
