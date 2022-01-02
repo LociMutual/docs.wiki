@@ -33,7 +33,7 @@ Loci Associates engage the DAO in 4 fundamental ways:
 ## Governance: [Loci GLOBAL](https://github.com/BrazosCC/docs/wiki/Governance-Token:-LG) token holders (LG) govern DAO [property](https://github.com/BrazosCC/docs/wiki/DAO-Property) long term
 The purpose and mission of Loci Mutual are codefied in the [Loci Program](https://github.com/BrazosCC/docs/wiki/Loci-Program-Agreement) agreement between mutual principals in devotion to the assocation of users.
 
-## Semi-autonomous experts direct and manage non-financial cashiers and a decentralized treasury for DAO associates
+## Semi-autonomous [experts](https://github.com/BrazosCC/docs/wiki/DAO-Directors-and-Managers) direct and manage non-financial cashiers and a decentralized treasury for DAO associates
 
 ### The DAO management participants are diverse, but all are expert:<br>
 * Producers: commercial residential plan, design, build <br>
