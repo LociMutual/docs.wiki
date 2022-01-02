@@ -1,6 +1,6 @@
 CMBT = commercial mortgage-backed token
 
-Loci CMBTs are mortgage-backed tokens secured by a Loci collateral package securing a particular property. 
+Loci CMBTs are mortgage-backed tokens secured by a mortgage property, specifically the income a property might produce. 
 
 Collateral package:  Each indebtedness underlying a CMBT is collateralized using a note, deed of trust, pledge, regulatory agreement, security instrument, and mutual repayment guaranty.
 
