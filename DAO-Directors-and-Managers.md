@@ -6,11 +6,11 @@ Real estate production <br>
 Local cashiers and DAO treasury <br>
 Liquidity providers<br>
 
-Mutual property communities are built around front office systems and routines:
-Community hosts
-Investor relations
-Trainers
-Scouts
-Routine edu content production
+Mutual property communities are built around front office systems and routines: <br>
+Community hosts <br>
+Investor relations <br>
+Trainers <br>
+Scouts <br>
+Routine edu content production <br>
 
 
