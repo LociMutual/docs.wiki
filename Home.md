@@ -6,12 +6,12 @@ The mutual [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is manage
 
 1. Review the association agreement
 1. Create a private wallet using Metamask
-1. Engage Loci Mutual
-* 1. Mint Loci USD with USDC, USDT or DAI
-* 1. Participate in the LG Auction (starts 1-11-2022)
-* 1. Swap LUSD for Loci Bells
-* 1. Swap LUSD for CASATX Bells
-* 1. Swap LUSD for MS160TX Bells
+1. Use Loci Mutual dapps securely and privately
+* Mint Loci USD with USDC, USDT or DAI
+* Participate in the LG Auction (starts 1-11-2022)
+* Swap LUSD for Loci Bells
+* Swap LUSD for CASATX Bells
+* Swap LUSD for MS160TX Bells
 
 
 
