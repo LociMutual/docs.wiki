@@ -30,11 +30,11 @@ The purpose and mission of Loci Mutual are codefied in the [Loci Program](https:
 ## Experts direct, manage, and serve as the treasury for Loci Mutual and its individual associates.<br>
 Subject-matter experts organize as a pack, utilizing common systems and tools, to benefit Loci associates as a whole.
 
-### Producers
-### Liquidity providers
-### Community hosts
-### Trainers
-### Scouts
-### Merchants
-### Managers
-### Mutual property cashiers
+> ### Producers
+> ### Liquidity providers
+> ### Community hosts
+> ### Trainers
+> ### Scouts
+> ### Merchants
+> ### Managers
+> ### Mutual property cashiers
