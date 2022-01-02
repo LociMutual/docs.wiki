@@ -30,11 +30,11 @@ The purpose and mission of Loci Mutual are codefied in the [Loci Program](https:
 ## Experts direct, manage, and serve as the treasury for Loci Mutual and its individual associates.<br>
 Subject-matter experts organize as a pack, utilizing common systems and tools, to benefit Loci associates as a whole.
 
-> ### Producers: commercial residential plan, design, build 
-> ### Liquidity providers: Loci USD and each CMBT will maintain liquidity pools and offer staking rewards
-> ### Community hosts: county, city, state, and national organizing across 45 known nations
-> ### Trainers: individuals learning to teach users at each level
-> ### Property Scouts and Wholesalers: real estate acquisitions are people directed and information driven
-> ### Merchants: vendor to vendor, merchant to merchant, patron to merchant spending of Loci USD will grow organically
-> ### Managers: residential property managers collect rents exclusively for Loci USD
-> ### Mutual property cashiers: devoted cashiers serve the mutual property system, accepting fiat, generating Loci USD.
+> Producers: commercial residential plan, design, build <br>
+> Liquidity providers: Loci USD and each CMBT will maintain liquidity pools and offer staking rewards<br>
+> Community hosts: county, city, state, and national organizing across 45 known nations<br>
+> Trainers: individuals learning to teach users at each level<br>
+> Property Scouts and Wholesalers: real estate acquisitions are people directed and information driven<br>
+> Merchants: vendor to vendor, merchant to merchant, patron to merchant spending of Loci USD will grow organically<br>
+> Managers: residential property managers collect rents exclusively for Loci USD<br>
+> Mutual property cashiers: devoted cashiers serve the mutual property system, accepting fiat, generating Loci USD<br>
