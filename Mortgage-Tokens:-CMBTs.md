@@ -1,7 +1,13 @@
 CMBT = commercial mortgage-backed token
 
-Loci CMBTs are mortgage-backed tokens secured by the collateral package securing a particular property. 
-
-All DAO property is owned mutually, yet there is a single legal entity acting as a commercial borrower for all CMBTs.
+Loci CMBTs are mortgage-backed tokens secured by a Loci collateral package securing a particular property. 
 
 Collateral package:  Each indebtedness underlying a CMBT is collateralized using a note, deed of trust, pledge, regulatory agreement, security instrument, and mutual repayment guaranty.
+
+## Active real estate opportunities include both Texas commercial single family for rent and multifamily real estate
+
+CASATX -- Casa Cascade is a commercial single family property acquired to rent
+MS160TX -- Mammoth Springs is a commercial multifamily development project ready for design and planning
+Loci Bells -- LBs are a commercial mortgage property secured by Loci Mutual software and IP assets acquired by originating 111 million $1 LBs with and average coupon rate of 8%
+
+All CMBTs have a terminal Call Date 36 months from the whole note origination recording date with the Texas Secretary of State.
