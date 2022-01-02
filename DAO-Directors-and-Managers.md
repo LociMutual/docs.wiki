@@ -1,4 +1,4 @@
-Loci Mutual is served by semi-autonomous experts across multiple categories.
+### Loci Mutual is served by semi-autonomous experts across multiple categories.
 
 DAO systems and token liquidity require back-office expertise and services:
 Engineering and media <br>
