@@ -10,6 +10,6 @@ Eric and Jason united in a quest to uncover decentralized solutions for the basi
 [Jason Willard](https://www.linkedin.com/in/jkw-iii/). Project leader, real estate developer, accountant.
 
 
-# LG is available on the Ethereum mainnet
+# [LG](https://github.com/BrazosCC/docs/wiki/Governance-Token:-LG) is available on the Ethereum mainnet
 
 # [Skale.network](https://skale.network) is the L2 network provider for Loci CMBTs
