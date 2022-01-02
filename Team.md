@@ -12,4 +12,4 @@ Eric and Jason united in a quest to uncover decentralized solutions for the basi
 
 # Loci GLOBAL is available on the Ethereum mainnet
 
-# Skale.Network is the L2 network provider for Loci CMBTs
+# [Skale.network](https://skale.network) is the L2 network provider for Loci CMBTs
