@@ -29,11 +29,11 @@ The purpose and mission of Loci Mutual are codefied in the [Loci Program](https:
 
 ## Semi-autonomous experts direct, manage, and serve as a hybrid cashier-decentralized treasurer for Loci Mutual associates. 
 
-> Producers: commercial residential plan, design, build <br>
-> Liquidity providers: Loci USD and each CMBT will maintain liquidity pools and offer staking rewards<br>
-> Community hosts: county, city, state, and national organizing across 45 known nations<br>
-> Trainers: individuals learning to teach users at each level<br>
-> Property Scouts and Wholesalers: real estate acquisitions are people directed and information driven<br>
-> Merchants: vendor to vendor, merchant to merchant, patron to merchant spending of Loci USD will grow organically<br>
-> Managers: residential property managers collect rents exclusively for Loci USD<br>
-> Mutual property cashiers: devoted cashiers serve the mutual property system, accepting fiat, generating Loci USD<br>
+Producers: commercial residential plan, design, build <br>
+Liquidity providers: Loci USD and each CMBT will maintain liquidity pools and offer staking rewards<br>
+Community hosts: regional non-US hosts, local county, city, state, and US region<br>
+Trainers: individuals learning to teach users at each level<br>
+Property Scouts and Wholesalers: real estate acquisitions are people directed and information driven<br>
+Merchants: vendor to vendor, merchant to merchant, patron to merchant spending of Loci USD will grow organically<br>
+Managers: residential property managers collect rents exclusively for Loci USD<br>
+Mutual property cashiers: devoted cashiers serve the mutual property system, accepting fiat, generating Loci USD<br>
