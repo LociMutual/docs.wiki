@@ -33,7 +33,7 @@ Loci Associates representing many personas engage the DAO in 4 fundamental ways:
 ## Semi-autonomous [experts](https://github.com/BrazosCC/docs/wiki/DAO-Directors-and-Managers) direct and manage non-financial cashiers and a decentralized treasury for DAO associates
 
 ### A diverse group of experts serve DAO participants:<br>
-* Producers: commercial residential plan, design, build <br>
+* Producers: plan, design, build of commercial residential property built to rent<br>
 * Liquidity providers: Loci USD and each CMBT will offer staking rewards to create liquidity pools<br>
 * Community hosts: regional non-US hosts, local US county, city, state<br>
 * Trainers: individuals learning to teach users at each level<br>
