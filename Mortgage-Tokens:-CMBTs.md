@@ -8,6 +8,6 @@ Collateral package:  Each indebtedness underlying a CMBT is collateralized using
 
 CASATX -- Casa Cascade is a commercial single family property acquired to rent<br>
 MS160TX -- Mammoth Springs is a commercial multifamily development project ready for design and planning<br>
-Loci Bells -- LBs are a commercial mortgage property secured by Loci Mutual software and IP assets acquired by originating 111 million $1 LBs with and average coupon rate of 8%<br>
+Loci Bells -- LBs are a commercial mortgage property secured by Loci Mutual software and IP assets acquired by originating 111 million $1 LBs with and average coupon rate of 8% on June 11, 2021. The original duration of the tokens expires in 3 years.<br>
 <br>
 All CMBTs have a terminal Call Date 36 months from the whole note origination recording date with the Texas Secretary of State.<br>
