@@ -28,7 +28,7 @@ Loci Associates representing many personas engage the DAO in 4 fundamental ways:
 * Spending power users: spend and invest LUSD to hold LG and Loci CMBTs for tax deferred growth
 * Experts: produce, direct, cashier or manage Loci Mutual real estate
 * Liquidity Providors: stake capital to create liquidity pools for the benefit of DAO participants
-* Residents: grow individual property and mutual equity building physical Loci communities
+* Residents: grow individual property and mutual equity with a secured mutual property lease
 
 ## Semi-autonomous [experts](https://github.com/BrazosCC/docs/wiki/DAO-Directors-and-Managers) direct and manage non-financial cashiers and a decentralized treasury for DAO associates
 
