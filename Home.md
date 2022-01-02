@@ -15,7 +15,7 @@ DAO efficiency gains, all its free cash, are reinvested perpetually in mutual pr
 1. Use Loci d-apps securely and privately
 * > Mint [Loci USD](https://github.com/BrazosCC/docs/wiki/Stable-Token:-LUSD) with USDC, USDT or DAI
 * > LG Auction (starts 1-11-2022) for LUSD
-* > LUSD swapped for Loci Bells, CASATX, and MS160TX
+* > Swap Loci USD for Loci Bells, CASATX, and MS160TX
 
 
 ## Mission: expand access to cost-effecitive Texas housing
