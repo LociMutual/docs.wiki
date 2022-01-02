@@ -2,8 +2,6 @@
 
 The mutual [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by [multi-category experts](https://github.com/BrazosCC/docs/wiki/Multi-category-Expertise) devoted to individual Loci associates [residents, patrons, property sellers, and token investors].
 
-Loci Mutual is devoted to associates as they use Loci USD to achieve the mission: residents paying rent with LUSD, patrons spending LUSD, merchants collecting LUSD, property selling to Loci Mutual, and stable coin investors acquiring Loci Bells with LUSD.
-
 # Quick Start
 
 1. Review the association agreement
@@ -15,7 +13,7 @@ Loci Mutual is devoted to associates as they use Loci USD to achieve the mission
 
 
 ## Mission: expand access to cost-effecitive Texas housing
-
+Loci Mutual is devoted to associates using Loci USD to expand access to cost-effective hosuing: residents paying rent with LUSD, patrons spending LUSD, merchants collecting LUSD, property selling to Loci Mutual, and stable coin investors acquiring Loci Bells with LUSD.
 
 ### Method: DAO associates are building a [No Gas Marketplace](Https://GitHub.com/BrazosCC/docs/wiki/no-gas-marketplace) for [CMBTs](https://github.com/BrazosCC/docs/wiki/Mortgage-Tokens:-CMBTs) and stable tokens 
 
