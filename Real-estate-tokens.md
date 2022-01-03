@@ -1,0 +1,1 @@
+Real estate tokens are collateralized and secured by DAO mutual property acquired with token proceeds.
