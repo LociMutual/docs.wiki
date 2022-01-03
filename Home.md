@@ -1,10 +1,10 @@
 # Loci Mutual is a [real estate](https://github.com/BrazosCC/docs/wiki/Mortgage-Tokens:-CMBTs) DAO building the mutual economy
 
-The mutual [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by [multi-category experts](https://github.com/BrazosCC/docs/wiki/Directors-and-Managers) for Loci associates to protect their spending power.
+The mutual [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by [multi-category experts](https://github.com/BrazosCC/docs/wiki/Directors-and-Managers) for Loci associates to protect their spending power. Compared to traditional real ownership and investing associates:
 
 * avoid property taxes and other costs by mutual charitable pursuit
-* limit federal income tax by mutual pursuit of its charitable purpose
-* project cash expense is reduced by converting interest expense to non-cash real estate token growth 
+* limit federal income tax by mutual pursuit of a charitable purpose
+* reduce cash expense by converting interest expense to non-cash token growth (Loci CMBTs)
 
 Loci Mutual token owners direct DAO mutual assets and reinvest all gains. All DAO cash net of expense and liquidity reserves is reinvested durably in [mutual property](https://github.com/BrazosCC/docs/wiki/DAO-Property) to benefit [Loci GLOBAL (LG)](https://github.com/BrazosCC/docs/wiki/Mutual-Governance:-LG-token) holders long term.
 
