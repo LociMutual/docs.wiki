@@ -21,7 +21,7 @@ DAO efficiency gains, cash net of expense and liquidity reserves, are reinvested
 ## Mission: expand access to cost-effecitive Texas housing
 Loci Mutual is devoted to the ecosystem of associates using Loci USD, expanding access to cost-effective housing: residents paying rent with LUSD, patrons spending LUSD merchants, merchants collecting LUSD from patrons, selling real estate to the DAO for LUSD, and stable coin investors swapping LUSD for real estate tokens.
 
-### Method: managers organize a [No Gas Marketplace](Https://GitHub.com/BrazosCC/docs/wiki/no-gas-marketplace) for Loci associates to exchange collateralized smart contracts
+### Method: managers organize a [No Gas Marketplace](Https://GitHub.com/BrazosCC/docs/wiki/no-gas-marketplace) for associates to exchange collateralized Loci smart contracts
 
 Loci Associates engage the DAO in 4 fundamental ways:
 
