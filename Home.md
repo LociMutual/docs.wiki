@@ -8,7 +8,7 @@ Compare the DAO with traditional individual segregated ownership:
 * limit federal tax liabilities generated from charitable revenue
 * eliminate principal and interest expense (cash) with mutual growth tokens [Loci CMBTs](https://github.com/BrazosCC/docs/wiki/CMBT-Mortgage-token)
 
-Loci Mutual governance token owners direct DAO assets and reinvest all gains. All DAO cash net of expense and liquidity reserves is reinvested durably in [mutual property](https://github.com/BrazosCC/docs/wiki/DAO-Property) to benefit [Loci GLOBAL (LG)](https://github.com/BrazosCC/docs/wiki/Mutual-Governance:-LG-token) holders long term.
+Governance token owners direct DAO assets and reinvest all gains. All DAO cash net of expense and liquidity reserves is reinvested durably in [mutual property](https://github.com/BrazosCC/docs/wiki/DAO-Property) to benefit [Loci GLOBAL (LG)](https://github.com/BrazosCC/docs/wiki/Mutual-Governance:-LG-token) holders long term.
 
 # Quick Start
 
