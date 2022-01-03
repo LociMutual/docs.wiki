@@ -23,7 +23,7 @@ Loci Mutual is devoted to the ecosystem of associates using Loci USD, expanding 
 
 ### Method: managers organize a [No Gas Marketplace](Https://GitHub.com/BrazosCC/docs/wiki/no-gas-marketplace) for Loci associates to exchange collateralized smart contracts
 
-Loci Associates representing many personas engage the DAO in 4 fundamental ways:
+Loci Associates engage the DAO in 4 fundamental ways:
 
 * Spending power users: spend and invest LUSD to hold LG and Loci CMBTs for tax deferred growth
 * Experts: produce, direct, cashier or manage Loci Mutual real estate
