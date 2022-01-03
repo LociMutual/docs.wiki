@@ -4,9 +4,9 @@ The mutual [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is manage
 
 * avoid property taxes and other costs by mutual charitable pursuit
 * limit federal income tax by mutual pursuit of its charitable purpose
-* Property-level cash expense is reduced by eliminating project interest expense, delivering daily token growth to investors instead
+* project cash expense is reduced by converting interest expense to non-cash real estate token growth 
 
-The Loci Mutual governance token owners direct mutual assets and reinvest DAO gains. All cash net of expense and liquidity reserves is reinvested durably in [mutual property](https://github.com/BrazosCC/docs/wiki/DAO-Property) to benefit [Loci GLOBAL (LG)](https://github.com/BrazosCC/docs/wiki/Mutual-Governance:-LG-token) holders long term.
+Loci Mutual token owners direct DAO mutual assets and reinvest all gains. All DAO cash net of expense and liquidity reserves is reinvested durably in [mutual property](https://github.com/BrazosCC/docs/wiki/DAO-Property) to benefit [Loci GLOBAL (LG)](https://github.com/BrazosCC/docs/wiki/Mutual-Governance:-LG-token) holders long term.
 
 # Quick Start
 
