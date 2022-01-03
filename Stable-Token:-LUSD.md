@@ -2,10 +2,10 @@ Loci USD is minted by DAO associates using USDC, USDT, DAI or participating Loci
 
 Loci USD is a swappable instrument for regional Loci pairs. Regional pairs that we expect to serve include:
 
-Argentina<br>
-Brazil <br>
-Colombia <br>
-Mexico <br>
+Argentina: Loci ARS<br>
+Brazil: Loci BRL<br>
+Colombia: Loci COP<br>
+Mexico: Loci MXN<br>
 
 In the Middle East we aim to support local cashiers in these regions:
 
