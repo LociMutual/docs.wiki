@@ -24,7 +24,7 @@ Governance token owners direct DAO assets and reinvest all gains. All DAO cash n
 
 Loci Mutual is devoted to the mutual owner ecosystem of associates expanding use of Loci USD, expanding access to cost-effective housing: residents paying rent with LUSD, patrons spending LUSD with merchants, merchants collecting LUSD from patrons, individual owners selling real estate to the DAO for LUSD, and stable coin investors swapping LUSD for real estate tokens.
 
-### Method: managers organize a [No Gas Marketplace](Https://GitHub.com/BrazosCC/docs/wiki/no-gas-marketplace) for the mutual owner economy
+### Method: managers organize a [No Gas Marketplace](Https://GitHub.com/BrazosCC/docs/wiki/no-gas-marketplace) for owners of the mutual economy
 
 Loci mutual owners engage the DAO in 4 fundamental ways:
 
