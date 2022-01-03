@@ -9,9 +9,9 @@ Mexico <br>
 
 In the Middle East we aim to support local cashiers in these regions:
 
-Egypt
-KSA
-Iraq
-UAE
+Egypt <br>
+KSA <br>
+Iraq <br>
+UAE <br>
 
 
