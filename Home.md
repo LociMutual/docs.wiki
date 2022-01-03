@@ -24,13 +24,13 @@ Loci Mutual governance token owners direct DAO assets and reinvest all gains. Al
 
 Loci Mutual is devoted to the mutual owner ecosystem of associates expanding use of Loci USD, expanding access to cost-effective housing: residents paying rent with LUSD, patrons spending LUSD with merchants, merchants collecting LUSD from patrons, individual owners selling real estate to the DAO for LUSD, and stable coin investors swapping LUSD for real estate tokens.
 
-### Method: managers organize a [No Gas Marketplace](Https://GitHub.com/BrazosCC/docs/wiki/no-gas-marketplace) for the mutual economy of Loci associates who use Loci smart contracts
+### Method: managers organize a [No Gas Marketplace](Https://GitHub.com/BrazosCC/docs/wiki/no-gas-marketplace) for the mutual owner economy
 
-Loci Associates engage the DAO in 4 fundamental ways:
+Loci mutual owners engage the DAO in 4 fundamental ways:
 
-* Spending power users: spend and invest LUSD to hold LG and Loci CMBTs for tax deferred growth
-* Experts: produce, direct, cashier or manage Loci Mutual real estate
-* Liquidity Providors: stake capital to create liquidity pools for the benefit of DAO participants
-* Residents: grow individual property and mutual equity with a secured mutual property lease
+* Spend and invest: spend and invest LUSD to hold LG and Loci CMBTs for tax deferred growth
+* Enjoy expertise: experts produce, direct, cashier and manage Loci Mutual real estate
+* Stake: mutual owners stake capital for mutual returns creating liquidity pools for the benefit of participants
+* Live mutually: grow individual property and mutual equity with a secured mutual property lease
 
 ## Semi-autonomous [regional directors](https://github.com/BrazosCC/docs/wiki/Directors-and-Managers) manage DAO cashiers and treasury
