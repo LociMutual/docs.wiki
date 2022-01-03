@@ -1,9 +1,3 @@
-CMBT = commercial mortgage-backed token
-
-Loci CMBTs are mortgage-backed tokens secured by a mortgage property, specifically the income a property might produce. 
-
-Collateral package:  Each indebtedness underlying a CMBT is collateralized using a note, deed of trust, pledge, regulatory agreement, security instrument, and mutual repayment guaranty.
-
 ## Discover active Loci Bell real estate opportunities
 
 [CASATX](https://www.facebook.com/media/set/?set=a.2505415349590293&type=3) -- Casa Cascade is a commercial single family property acquired to rent<br>
