@@ -28,7 +28,7 @@ Loci Mutual is devoted to the mutual owner ecosystem of associates expanding use
 
 Loci mutual owners engage the DAO in 4 fundamental ways:
 
-* Spend and invest: spend and invest LUSD to hold LG and Loci CMBTs for tax deferred growth
+* Spend, avoid costs, invest: spend and invest LUSD. Hold CMBTs and the mutual token LG
 * Enjoy expertise: experts produce, direct, cashier and manage Loci Mutual real estate
 * Stake: mutual owners stake capital for mutual returns creating liquidity pools for the benefit of participants
 * Live mutually: grow individual property and mutual equity with a secured mutual property lease
