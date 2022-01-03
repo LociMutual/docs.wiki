@@ -4,7 +4,7 @@ The [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by [m
 
 Compare the DAO with traditional individual segregated ownership:
 
-* avoid real estate property taxes and other taxes on material costs
+* avoid real estate property taxes and tax on material costs
 * limit federal income tax liability
 * eliminate cash principal and interest expense converting mortgages to non-cash growth tokens [Loci CMBTs](https://github.com/BrazosCC/docs/wiki/CMBT-Mortgage-token)
 
