@@ -1,4 +1,4 @@
-Loci USD is minted by DAO associates using USDC, USDT, DAI or participating Loci fiat cashiers.  
+Loci USD is minted by DAO associates using USDC, USDT, DAI or participating Loci fiat (USD) cashiers.  
 
 Loci USD is a swappable instrument for regional Loci pairs. Regional pairs that we expect to serve include:
 
