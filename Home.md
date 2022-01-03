@@ -2,10 +2,10 @@
 
 The [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by [multi-category experts](https://github.com/BrazosCC/docs/wiki/Directors-and-Managers) for Loci associates building the mutual ownership economy.
 
-Compare the DAO with traditional ownership and investing:
+Compare the DAO with traditional individual direct ownership:
 
-* avoid property taxes and other costs
-* limit federal tax liabilities
+* avoid real estate property taxes and other taxes on material costs
+* limit federal income tax liability
 * eliminate cash principal and interest expense converting mortgages to non-cash growth tokens (Loci CMBTs)
 
 Loci Mutual governance token owners direct DAO assets and reinvest all gains. All DAO cash net of expense and liquidity reserves is reinvested durably in [mutual property](https://github.com/BrazosCC/docs/wiki/DAO-Property) to benefit [Loci GLOBAL (LG)](https://github.com/BrazosCC/docs/wiki/Mutual-Governance:-LG-token) holders long term.
