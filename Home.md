@@ -2,7 +2,7 @@
 
 The [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by [multi-category experts](https://github.com/BrazosCC/docs/wiki/Directors-and-Managers) for Loci associates building the mutual ownership economy.
 
-Compare the DAO with traditional individual direct ownership:
+Compare the DAO with traditional individual segregated ownership:
 
 * avoid real estate property taxes and other taxes on material costs
 * limit federal income tax liability
