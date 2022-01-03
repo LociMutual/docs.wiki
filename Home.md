@@ -1,4 +1,4 @@
-# Loci Mutual is a commercial residential [real estate](https://github.com/BrazosCC/docs/wiki/Mortgage-Tokens:-CMBTs) DAO
+# Loci Mutual is a residential [real estate](https://github.com/BrazosCC/docs/wiki/Mortgage-Tokens:-CMBTs) DAO building the mutual economy
 
 The mutual [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by [multi-category experts](https://github.com/BrazosCC/docs/wiki/Directors-and-Managers) for Loci associates to protect their mutual spending power.
 
