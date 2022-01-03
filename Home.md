@@ -1,4 +1,4 @@
-# Loci Mutual is a [real estate](https://github.com/BrazosCC/docs/wiki/Mortgage-Tokens:-CMBTs) DAO building the mutual ownership economy
+# Loci Mutual is a [real estate](https://github.com/BrazosCC/docs/wiki/Real-Estate) DAO building the mutual ownership economy
 
 The [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by [multi-category experts](https://github.com/BrazosCC/docs/wiki/Directors-and-Managers) building the mutual ownership economy.
 
