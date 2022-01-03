@@ -4,7 +4,7 @@ The mutual [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is manage
 
 * Loci Mutual avoids property taxes and other costs by its charitable purpose
 * Loci Mutual limits federal income tax by its charitable purpose
-* CMBTs reduce property-level cash expense by eliminating interest expense, delivery token growth daily instead
+* CMBTs reduce property-level cash expense by eliminating interest expense, delivering token growth daily instead
 
 DAO efficiency gains, cash net of expense and liquidity reserves, are reinvested perpetually in [mutual property](https://github.com/BrazosCC/docs/wiki/DAO-Property) to benefit [Loci GLOBAL (LG)](https://github.com/BrazosCC/docs/wiki/Mutual-Governance:-LG-token) holders long term.
 
