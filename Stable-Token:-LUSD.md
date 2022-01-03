@@ -9,9 +9,9 @@ Mexico: Loci MXN<br>
 
 In the Middle East we aim to support local cashiers in these regions:
 
-Egypt <br>
-KSA <br>
-Iraq <br>
-UAE <br>
+Egypt: Loci pound<br>
+KSA: Loci riyal<br>
+Iraq: Loci dinar<br>
+UAE: Loci riyal<br>
 
 
