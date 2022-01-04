@@ -1,14 +1,15 @@
 ## Discover active Loci Bell real estate opportunities
 
 [CASATX](https://www.facebook.com/media/set/?set=a.2505415349590293&type=3) -- Casa Cascade is a commercial single family property acquired to rent<br>
-[MS160TX](https://www.facebook.com/media/set/?set=a.2510968712368290&type=3) -- Mammoth Springs is a commercial multifamily development project ready for design and planning<br>
 
 Ticker Symbol .....Coupon<br>
-30LBCASATX20240215 2%<br>
-60LBCASATX20240215 3%<br>
-90LBCASATX20240215 7%<br>
+2.0%  30LBCASATX20240215<br>
+2.5%  60LBCASATX20240215<br>
+7.0%  90LBCASATX20240215<br>
 <br>
 Each contract corresponding to a particular CMBT will have a unique contract address.<br>
+
+[MS160TX](https://www.facebook.com/media/set/?set=a.2510968712368290&type=3) -- Mammoth Springs is a commercial multifamily development project ready for design and planning<br>
 
 ## Discover active Loci Bell software opportunities
 
