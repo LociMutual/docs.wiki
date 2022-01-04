@@ -2,7 +2,7 @@
 
 [CASATX](https://www.facebook.com/media/set/?set=a.2505415349590293&type=3) -- Casa Cascade is a commercial single family property acquired to rent<br>
 
-Coupon Ticker Symbol <br>
+**Coupon rate * Ticker Symbol <br>**
 2.0%   30LBCASATX20240215<br>
 2.5%   60LBCASATX20240215<br>
 7.0%   90LBCASATX20240215<br>
