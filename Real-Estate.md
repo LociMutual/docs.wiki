@@ -7,7 +7,7 @@
 * 2.5%   60LBCASATX20240215<br>
 * 7.0%   90LBCASATX20240215<br>
 
-Each contract corresponding to a particular CMBT will have a unique contract address.
+Each contract corresponding to a particular CMBT will have a unique contract address as soon as they become available.
 
 <br>
 <br>
