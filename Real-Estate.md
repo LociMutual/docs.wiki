@@ -7,6 +7,8 @@ Ticker Symbol .....Coupon<br>
 30LBCASATX20240215 2%<br>
 60LBCASATX20240215 3%<br>
 90LBCASATX20240215 7%<br>
+<br>
+Each contract corresponding to a particular CMBT will have a unique contract address.<br>
 
 ## Discover active Loci Bell software opportunities
 
@@ -20,3 +22,4 @@ The 111 million Loci Bells were originated in three tranches, each with a unique
 * 30LB20240611|   30 days|   6%|     3YR Call<br>
 * 60LB20240611|  60 days|   8%|     3YR Call<br>
 * 90LB20240611|   90 days|   10%|    3YR Call<br>
+Each contract corresponding to a particular CMBT will have a unique contract address.
