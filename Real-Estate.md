@@ -6,8 +6,11 @@
 * 2.0%   30LBCASATX20240215<br>
 * 2.5%   60LBCASATX20240215<br>
 * 7.0%   90LBCASATX20240215<br>
+
+Each contract corresponding to a particular CMBT will have a unique contract address.
+
 <br>
-Each contract corresponding to a particular CMBT will have a unique contract address.<br>
+<br>
 
 [MS160TX](https://www.facebook.com/media/set/?set=a.2510968712368290&type=3) -- Mammoth Springs is a commercial multifamily development project ready for design and planning<br>
 <br>
