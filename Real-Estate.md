@@ -25,7 +25,7 @@ Loci Bells are software secured mortgage tokens. Each day, Loci Bells grow token
 
 The 111 million Loci Bells were originated in three tranches, each with a unique coupon rate of growth.<br>
 <br>
-**Ticker|          Max call frequency| Coupon rate of growth| Terminal call date<br>**
+**Coupon rate * Ticker Symbol<br>**
 * 6.0% * 30LB20240611<br>
 * 8.0% * 60LB20240611<br>
 * 10.0% * 90LB20240611<br>
