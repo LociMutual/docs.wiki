@@ -22,4 +22,5 @@ The 111 million Loci Bells were originated in three tranches, each with a unique
 * 30LB20240611|   30 days|   6%|     3YR Call<br>
 * 60LB20240611|  60 days|   8%|     3YR Call<br>
 * 90LB20240611|   90 days|   10%|    3YR Call<br>
-Each contract corresponding to a particular CMBT will have a unique contract address.
+<br>
+Each smart contract corresponding to Loci Bells will have a unique contract address.
