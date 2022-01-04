@@ -33,4 +33,4 @@ The 111 million Loci Bells were originated in three tranches, each with a unique
 * 8.0% * 60LB20240611<br>
 * 10.0% * 90LB20240611<br>
 <br>
-Each smart contract corresponding to Loci Bells will have a unique contract address.
+Each smart contract corresponding to Loci Bells will have a unique contract address as well. 
