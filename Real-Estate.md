@@ -11,7 +11,7 @@ Each contract corresponding to a particular CMBT will have a unique contract add
 
 [MS160TX](https://www.facebook.com/media/set/?set=a.2510968712368290&type=3) -- Mammoth Springs is a commercial multifamily development project ready for design and planning<br>
 <br>
-**Coupon rate * Ticker Symbol <br>
+**Coupon rate * Ticker Symbol<br>**
 * 3.0% * 30LBCASATX20240215<br>
 * 3.5% * 60LBCASATX20240215<br>
 * 7.0% * 90LBCASATX20240215<br>
