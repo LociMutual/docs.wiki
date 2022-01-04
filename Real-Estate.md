@@ -12,8 +12,8 @@ Each contract corresponding to a particular CMBT will have a unique contract add
 [MS160TX](https://www.facebook.com/media/set/?set=a.2510968712368290&type=3) -- Mammoth Springs is a commercial multifamily development project ready for design and planning<br>
 <br>
 Coupon Ticker Symbol <br>
-2.0%   30LBCASATX20240215<br>
-2.5%   60LBCASATX20240215<br>
+3.0%   30LBCASATX20240215<br>
+3.5%   60LBCASATX20240215<br>
 7.0%   90LBCASATX20240215<br>
 <br>
 
@@ -26,8 +26,8 @@ Loci Bells are software secured mortgage tokens. Each day, Loci Bells grow token
 The 111 million Loci Bells were originated in three tranches, each with a unique coupon rate of growth.<br>
 <br>
 **Ticker|          Max call frequency| Coupon rate of growth| Terminal call date<br>**
-* 30LB20240611|   30 days|   6%|     3YR Call<br>
-* 60LB20240611|  60 days|   8%|     3YR Call<br>
-* 90LB20240611|   90 days|   10%|    3YR Call<br>
+* 6.0% * 30LB20240611<br>
+* 8.0% * 60LB20240611<br>
+* 10.0% * 90LB20240611<br>
 <br>
 Each smart contract corresponding to Loci Bells will have a unique contract address.
