@@ -1,8 +1,8 @@
 ## Discover active Loci Bell real estate opportunities
 
-[CASATX](https://www.facebook.com/media/set/?set=a.2505415349590293&type=3) -- Casa Cascade is a commercial single family property acquired to rent<br>
+[CASATX](https://www.facebook.com/media/set/?set=a.2505415349590293&type=3) -- Casa Cascade is a commercial single family property acquired to rent. Loci Bell tokens are standardardized smart contracts called [Loci CMBTs](https://github.com/BrazosCC/docs/wiki/CMBT-Mortgage-token)<br>
 
-Loci Bell tokens each a standardardized smart contract called [Loci CMBTs](https://github.com/BrazosCC/docs/wiki/CMBT-Mortgage-token)<br>
+
 **Coupon rate * Ticker Symbol <br>**
 * 2.0%   30LBCASATX20240215<br>
 * 2.5%   60LBCASATX20240215<br>
