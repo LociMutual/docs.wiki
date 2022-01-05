@@ -24,12 +24,19 @@ Bells hold a terminal Call Date three years following registration. Loci Bells a
 
 ## Discover active real estate opportunities
 
+Loci Home tokens grow principal daily, financing startup activities and mutual property acquisitions short term<br>
+**Coupon rate * Ticker Symbol <br>**
+* 7.00%   30LBHOME20250211<br>
+* 9.50%   60LBHOME20250211<br>
+* 12.0%   90LBHOME20250211<br>
+
+
 [CASATX](https://www.facebook.com/media/set/?set=a.2505415349590293&type=3) -- Casa Cascade is a commercial single family property acquired to rent<br>
 
 **Coupon rate * Ticker Symbol <br>**
-* 2.0%   30LBCASATX20240215<br>
-* 2.5%   60LBCASATX20240215<br>
-* 7.0%   90LBCASATX20240215<br>
+* 2.00%   30LBCASATX20240215<br>
+* 2.50%   60LBCASATX20240215<br>
+* 7.00%   90LBCASATX20240215<br>
 
 Each contract corresponding to a particular CMBT will have a unique contract address as soon as they become available.
 
@@ -39,9 +46,9 @@ Each contract corresponding to a particular CMBT will have a unique contract add
 [MS160TX](https://www.facebook.com/media/set/?set=a.2510968712368290&type=3) -- Mammoth Springs is a commercial multifamily development project ready for design and planning<br>
 <br>
 **Coupon rate * Ticker Symbol<br>**
-* 3.0% * 30LBCASATX20240215<br>
-* 3.5% * 60LBCASATX20240215<br>
-* 7.0% * 90LBCASATX20240215<br>
+* 3.00% * 30LBCASATX20240215<br>
+* 3.05% * 60LBCASATX20240215<br>
+* 7.00% * 90LBCASATX20240215<br>
 <br>
 
 ## Discover active software opportunities
@@ -53,8 +60,8 @@ Loci Bells are software secured mortgage tokens. Each day, Loci Bells grow token
 The 111 million Loci Bells were originated in three tranches, each with a unique coupon rate of growth.<br>
 <br>
 **Coupon rate * Ticker Symbol<br>**
-* 6.0% * 30LB20240611<br>
-* 8.0% * 60LB20240611<br>
+* 6.00% * 30LB20240611<br>
+* 8.00% * 60LB20240611<br>
 * 10.0% * 90LB20240611<br>
 <br>
 Each smart contract corresponding to Loci Bells will have a unique contract address as well. 
