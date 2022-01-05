@@ -1,14 +1,14 @@
 ## Loci Mutual is a [real estate](https://github.com/BrazosCC/docs/wiki/Real-Estate) DAO building a mutual ownership economy for participants of the housing, food, and auto industries
 
-The [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by [multi-category experts](https://github.com/BrazosCC/docs/wiki/Directors-and-Managers) building the mutual ownership economy.
+The multi-industry [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by [multi-category experts](https://github.com/BrazosCC/docs/wiki/Directors-and-Managers) building the mutual ownership economy for Loci associates.
 
-Compare the DAO with traditional individual segregated ownership:
+Compare the mutual DAO with traditional segregated ownership:
 
-* avoid ad valorem property taxes and tax on material
-* limit federal tax liabilities generated from charitable revenue
-* eliminate principal and interest expense (cash) with mutual growth tokens [Loci CMBTs](https://github.com/BrazosCC/docs/wiki/CMBT-Mortgage-token)
+* DAO avoids ad valorem property taxes and tax on material
+* limit federal tax liabilities through mutual ownership and parallel mission alignment
+* eliminate DAO principal and interest expense (cash) using growth tokens [Loci CMBTs](https://github.com/BrazosCC/docs/wiki/CMBT-Mortgage-token)
 
-Individual owners will direct DAO mutual assets and reinvest earnings for mutual DAO participants. All DAO cash net of expense and liquidity reserves is reinvested durably in [mutual property](https://github.com/BrazosCC/docs/wiki/DAO-Property) for the mutual benefit of [Loci GLOBAL (LG)](https://github.com/BrazosCC/docs/wiki/Mutual-Governance:-LG-token) owners and DAO assocaites long term.
+Loci associates direct DAO assets and reinvest earnings for mutual DAO participants durably. All DAO cash net of expense and liquidity reserves is reinvested to acquiring additional [mutual property](https://github.com/BrazosCC/docs/wiki/DAO-Property) for [Loci GLOBAL (LG)](https://github.com/BrazosCC/docs/wiki/Mutual-Governance:-LG-token) owners and DAO assocaites long term.
 
 # Quick Start
 
