@@ -7,7 +7,7 @@
 * 2.5%   60LBCASATX20240215<br>
 * 7.0%   90LBCASATX20240215<br>
 
-Each contract corresponding to a particular CMBT will have a unique contract address as soon as they become available.
+Each contract corresponding to a particular CMBT will be unique. Contracts will become available in the coming weeks.
 
 <br>
 <br>
@@ -33,4 +33,4 @@ The 111 million Loci Bells were originated in three tranches, each with a unique
 * 8.0% * 60LB20240611<br>
 * 10.0% * 90LB20240611<br>
 <br>
-Each smart contract corresponding to Loci Bells will have a unique contract address as well. 
+Each contract corresponding to a particular CMBT will be unique. Contracts will become available in the coming weeks.
