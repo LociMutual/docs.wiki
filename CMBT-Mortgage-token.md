@@ -6,13 +6,19 @@ Mutual DAO property includes the following categories of assets:
 * Commercial software and IP 
 * Commercial residential real estate
 
-Each property category is owned mutually, but serves as collateral for a particular Loci CMBT. 
+Each property category is owned mutually by the DAO, but acts as collateral for a particular Loci CMBT indebtedness. 
 
 Loci CMBT are standardized debt instruments secured by note, commercial deed of trust, DAO regulatory agreement, equity pledge, and mutual repayment performance guaranty by the DAO. 
 
 CMBTs are bond-like, bearing $1 face value, an annual coupon rate of daily compounding growth, and bear a terminal repayment date three years following their initial registration. 
 
 CMBTs are available for use in two forms: non-growth instruments swappable for a particular type of collateral at initial mint (i.e. USDC/T) and fixed growth instruments secured by a particular long-lived asset or portfolio of assets like software or real estate. 
+
+Loci Bells featuring daily growth are registered in three unique tranches the sum of which equals the whole note value. 
+
+30LB 50% of face value 
+60LB 30% of face value 
+90LB 20% of face value 
 
 ## Discover active real estate opportunities
 
