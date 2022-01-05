@@ -1,4 +1,4 @@
-Loci Mutual finances mutual property acquisitions with the proceeds from Loci Bells, a secured indebtedness of the DAO corporate Borrower, and guaranteed to be repaid by the DAO mutual owner, a charitable corporation. 
+Loci Mutual finances **mutual property** acquisitions with the proceeds from Loci Bells, a secured indebtedness of the DAO corporate Borrower, and guaranteed to be repaid by the DAO mutual owner, a charitable corporation. 
 
 Mutual DAO property includes the following categories of assets:
 
