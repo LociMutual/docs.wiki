@@ -16,9 +16,9 @@ CMBTs are available for use in two forms: non-growth instruments swappable for a
 
 Loci Bells featuring daily growth are registered in three unique tranches the sum of which equals the whole note value. 
 
-30LB 50% of whole note face value 
-60LB 30% of whole note face value
-90LB 20% of whole note face value 
+* 30LB 50% of whole note face value 
+* 60LB 30% of whole note face value
+* 90LB 20% of whole note face value 
 
 ## Discover active real estate opportunities
 
