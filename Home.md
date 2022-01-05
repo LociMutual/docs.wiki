@@ -8,12 +8,12 @@ Compare the DAO with traditional individual segregated ownership:
 * limit federal tax liabilities generated from charitable revenue
 * eliminate principal and interest expense (cash) with mutual growth tokens [Loci CMBTs](https://github.com/BrazosCC/docs/wiki/CMBT-Mortgage-token)
 
-Governance token owners direct DAO assets and reinvest all gains. All DAO cash net of expense and liquidity reserves is reinvested durably in [mutual property](https://github.com/BrazosCC/docs/wiki/DAO-Property) to benefit [Loci GLOBAL (LG)](https://github.com/BrazosCC/docs/wiki/Mutual-Governance:-LG-token) holders long term.
+Individual owners will direct DAO mutual assets and reinvest earnings for mutual DAO participants. All DAO cash net of expense and liquidity reserves is reinvested durably in [mutual property](https://github.com/BrazosCC/docs/wiki/DAO-Property) for the mutual benefit of [Loci GLOBAL (LG)](https://github.com/BrazosCC/docs/wiki/Mutual-Governance:-LG-token) owners and DAO assocaites long term.
 
 # Quick Start
 
-1. Review the association [use agreement](https://github.com/BrazosCC/docs/wiki/Use-Agreement)
-1. Create a private wallet at Metamask.io
+1. Review the [use agreement](https://github.com/BrazosCC/docs/wiki/Use-Agreement)
+1. Create a private wallet using https://Metamask.io
 1. Use Loci Mutual d-apps securely and privately beginning January 11, 2022:
 * > Mint [Loci USD](https://github.com/BrazosCC/docs/wiki/Stable-Token:-LUSD) with USDC, USDT or DAI
 * > Acquire [LG tokens](https://github.com/BrazosCC/docs/wiki/Mutual-Governance:-LG-token) at auction for LUSD, ETH, USDC, USDT and DAI
