@@ -1,4 +1,4 @@
-_Wanna build the mutual owner economy? Get in touch. Twitters DMs are always open._
+_Wanna build the mutual owner economy together? Let's get in touch. Jason's [DMs](https:twitter.com/jkw_iii) are always open on Twitter._
 
 ## Semi-autonomous experts are devoted to Loci Associates and mutual owners
 
