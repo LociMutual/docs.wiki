@@ -1,4 +1,4 @@
-## Loci Mutual is a [real estate](https://github.com/LociMutual/docs/wiki/Real-Estate) DAO building a mutual ownership economy for participants of the housing, food, and auto industries
+## Loci Mutual is a [real estate](https://github.com/LociMutual/docs/wiki/Real-Estate-Tokens) DAO building a mutual ownership economy for participants of the housing, food, and auto industries
 
 The multi-industry [DAO](https://github.com/LociMutual/docs/wiki/DAO-Components) is managed by [multi-category experts](https://github.com/LociMutual/docs/wiki/Directors-and-Managers) building the mutual ownership economy for Loci associates.
 
