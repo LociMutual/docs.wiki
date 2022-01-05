@@ -21,3 +21,11 @@ The DAO property owner is a charitable corporation operated by its semi-autonomo
 * Start Construction, a Texas builder since 2006, directs construction of residential property 
 * My Home Residential, a Texas property manager since 2009, manages real estate for mutual associates
 * Brazos River Properties, a Texas property manager since 2007, cashiers for mutual properties and the benefit Loci associates 
+
+## Mutual Property Portfolios
+The DAO holds portfolios of real estate and other property long term for the benefit of individual associates. The mutual owner serves as a permanent steward of assets essential to basic life systems: housing, food, and transportion.
+
+* Commercial residential multifamily portfolios
+* Commercial residential single family portfolios
+* Commercial auto property portfolios
+* Commercial food distribution portfolios
