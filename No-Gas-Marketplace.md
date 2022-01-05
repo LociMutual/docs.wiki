@@ -1,2 +1,12 @@
 LG tokens and CMBTs are acquired using the Loci stable token, LUSD. 
 
+The DAO engineering team is composing a 'No Gas' marketplace using the SKALE.network for L2 services.
+
+The 'No Gas' marketplace will serve users of the following Loci Mutual token instruments:
+
+* Loci USD stable coin
+* Loci Bell fixed growth tokens
+* LG governance token
+
+The roadmap for the marketplace features locally cashiered on-chain mimics of fiat currencies used in Latin America and the Middle East in order to expand access to cost-effective housing, food, and transportation to everyone everywhere.
+
