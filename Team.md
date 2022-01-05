@@ -12,4 +12,4 @@ Eric and Jason united in a quest to uncover decentralized solutions for the basi
 
 # [LG](https://github.com/BrazosCC/docs/wiki/Governance-Token:-LG) is available on the Ethereum mainnet
 
-# [Skale.network](https://skale.network) is the L2 network provider for Loci CMBTs
+# [Skale.network](https://skale.network) is the scheduled L2 network provider for Loci CMBTs
