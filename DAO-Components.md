@@ -12,7 +12,7 @@ The DAO components include:
 
 ## Mutual infrastructure
 * Private and open source software owned beneficially by Loci Mutual
-* Smart contracts: [governance token (LG)](https://github.com/BrazosCC/docs/wiki/Governance-Token-(LG)) and Loci CMBTs secured by mutual property
+* Smart contracts: [governance token (LG)](https://github.com/BrazosCC/docs/wiki/Governance-Token-(LG)), LUSD and CMBT growth instruments
 
 ## Management systems 
 The DAO property owner is a charitable corporation operated by its semi-autonomous management system subject to the LG governance system:
