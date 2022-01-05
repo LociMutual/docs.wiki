@@ -10,3 +10,14 @@ The 'No Gas' marketplace will serve users of the following Loci Mutual token ins
 
 The roadmap for the marketplace features locally cashiered on-chain mimics of fiat currencies used in Latin America and the Middle East in order to expand access to cost-effective housing, food, and transportation to everyone everywhere.
 
+##Where to transaction costs or gas come from?
+DAO administration:
+* Local cashiers (i.e. accepting fiat, or returning it for on-chain Loci)
+* DAO registration fees (i.e. minting LUSD, registering CMBT ownership)
+
+Public blockchain resources:
+* Level 1 gas fees (i.e. ETH mainnet)
+* Level 2 gas fees (i.e. SKALE.network)
+
+
+
