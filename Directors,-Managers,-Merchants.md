@@ -1,4 +1,4 @@
-## Semi-autonomous experts are devoted to Loci Associates
+## Semi-autonomous experts are devoted to Loci Associates and mutual owners
 
 DAO systems and token liquidity require back-office expertise and services:
 * Engineering, media teams, infrastructure <br>
