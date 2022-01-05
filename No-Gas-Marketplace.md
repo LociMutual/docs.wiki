@@ -13,11 +13,11 @@ The roadmap for the marketplace features locally cashiered on-chain mimics of fi
 ## Where do transaction costs or gas come from?
 DAO administration:
 * Local cashiers (i.e. accepting fiat, or returning it for on-chain Loci)
-* DAO registration fees (i.e. minting LUSD, registering CMBT ownership)
+* DAO registration fees (i.e. minting LUSD (mint 1.11%, burn 3%), registering CMBT ownership (2.89%))
 
 Public blockchain resources:
-* Level 1 gas fees (i.e. ETH mainnet)
-* Level 2 gas fees (i.e. SKALE.network)
+* Level 1 gas fees (i.e. ETH mainnet) incurred at transfer or send
+* Level 2 gas fees (i.e. SKALE.network) incurred at transfer or send
 
 
 
