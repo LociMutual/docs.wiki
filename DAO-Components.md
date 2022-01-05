@@ -16,11 +16,11 @@ The DAO components include:
 
 ## Management systems 
 The DAO property owner is a charitable corporation operated by its semi-autonomous management system subject to LG governance systems:
-* Piglet’s Nectar, a Texas engineering and community agency building DAO tools and systems since 2011
-* Brazos River Ventures, a Texas developer since 2009, directs acquisitions
-* Start Construction, a Texas builder since 2006, directs construction of residential property 
-* My Home Residential, a Texas property manager since 2009, manages real estate for mutual associates
-* Brazos River Properties, a Texas property manager since 2007, cashiers for mutual properties and the benefit Loci associates 
+* **Piglet’s Nectar**, a Texas engineering and community agency building DAO tools and systems since 2011
+* **Brazos River Ventures**, a Texas developer since 2009, directs acquisitions
+* **Start Construction**, a Texas builder since 2006, directs construction of residential property 
+* **My Home Residential**, a Texas property manager since 2009, manages real estate for mutual associates
+* **Brazos River Properties**, a Texas property manager since 2007, cashier for the mutual property DAO 
 
 ## Mutual Property Portfolios
 The DAO holds portfolios of real estate and other property long term for the benefit of individual associates. The mutual owner serves as a permanent steward of assets essential to basic life systems: housing, food, and transportion.
