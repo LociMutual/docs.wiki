@@ -5,10 +5,10 @@ Loci Bells each hold a face value of $1 Loci USD, each are marketable exclusivel
 
 The roadmap for Loci USD features swappable regional pairs minted for on-chain use by semi-autonomous non-bank cashiers with local currency. Regional pairs that we expect cashiers to serve include:
 
-*Argentina: Loci ARS<br>
-*Brazil: Loci BRL<br>
-*Colombia: Loci COP<br>
-*Mexico: Loci MXN<br>
+* Argentina: Loci ARS<br>
+* Brazil: Loci BRL<br>
+* Colombia: Loci COP<br>
+* Mexico: Loci MXN<br>
 
 In the Middle East we aim to support local cashiers in these regions:
 
