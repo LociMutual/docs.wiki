@@ -2,7 +2,7 @@
 
 The multi-industry [DAO](https://github.com/BrazosCC/docs/wiki/DAO-Components) is managed by [multi-category experts](https://github.com/BrazosCC/docs/wiki/Directors-and-Managers) building the mutual ownership economy for Loci associates.
 
-Compare the mutual DAO with traditional segregated ownership:
+Compare the mutual DAO with traditional segregated ownership of income producing and capital appreciating real estate:
 
 * DAO avoids ad valorem property taxes and tax on material
 * limit federal tax liabilities through mutual ownership and parallel mission alignment
