@@ -25,7 +25,7 @@ The DAO property owner is a charitable corporation operated by its semi-autonomo
 ## Mutual Property Portfolios
 The DAO holds portfolios of real estate and other property long term for the benefit of individual associates. The mutual owner serves as a permanent steward of assets essential to basic life systems: housing, food, and transportion.
 
-* Commercial residential multifamily portfolios
+* Commercial residential multifamily portfolios. Each portfolio begins with 1 mutual property, then grows.
 * Commercial residential single family portfolios
 * Commercial auto property portfolios
 * Commercial food distribution portfolios
