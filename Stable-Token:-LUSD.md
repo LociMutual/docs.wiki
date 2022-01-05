@@ -14,4 +14,4 @@ KSA: Loci riyal<br>
 Iraq: Loci dinar<br>
 UAE: Loci riyal<br>
 
-In all cases, Loci instruments will be on-chain tokens with a treasury secured both decentrally and with semi-autonomous cashiers. 
+In all cases, Loci instruments will be on-chain tokens with a treasury secured both decentrally and with semi-autonomous cashiers collecting and delivering fiat spending power on demand. 
