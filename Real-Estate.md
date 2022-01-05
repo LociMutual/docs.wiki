@@ -20,7 +20,7 @@ Each contract corresponding to a particular CMBT will have a unique contract add
 * 7.0% * 90LBCASATX20240215<br>
 <br>
 
-## Discover active Loci Bell software opportunities
+## Discover the Loci Bell software opportunity
 
 Loci Bells are software secured mortgage tokens. Each day, Loci Bells grow token principal tax-deferred.
 
