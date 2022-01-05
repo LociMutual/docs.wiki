@@ -15,7 +15,7 @@ The DAO components include:
 * Smart contracts: [governance token (LG)](https://github.com/BrazosCC/docs/wiki/Governance-Token-(LG)) and Loci CMBTs secured by mutual property
 
 ## Management systems 
-The DAO property owner is a charitable corporation operated by its semi-autonomous management system subject to LG governance systems:
+The DAO property owner is a charitable corporation operated by its semi-autonomous management system subject to the LG governance system:
 * **Piglet’s Nectar**, a Texas engineering and community agency building DAO tools and systems since 2011
 * **Brazos River Ventures**, a Texas developer since 2009, directs acquisitions
 * **Start Construction**, a Texas builder since 2006, directs construction of residential property 
