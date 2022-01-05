@@ -1,6 +1,9 @@
-Loci USD is minted by DAO associates using USDC, USDT, DAI or participating Loci fiat (USD) cashiers.  
+Loci USD is minted by DAO associates using USDC, USDT, DAI or participating Loci fiat (USD) cashiers.<br>
 
-Loci USD is a swappable instrument for regional Loci pairs. Regional pairs that we expect to serve include:
+Loci Bells each hold a face value of $1 Loci USD, each are marketable exclusively for LUSD. 
+
+
+The roadmap for Loci USD features swappable regional pairs minted for on-chain use by semi-autonomous non-bank cashiers with local currency. Regional pairs that we expect cashiers to serve include:
 
 Argentina: Loci ARS<br>
 Brazil: Loci BRL<br>
