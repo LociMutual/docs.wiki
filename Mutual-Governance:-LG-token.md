@@ -14,12 +14,12 @@ LOCI MUTUAL SOLUTION
 
 ERC1155 provides a perfect interface for managing a set of related tokens from a single contract with a single address.  Given a single ERC1155 contract address, the different classes of shares may be represented as integer token identities e.g. Founder = 0, Preferred = 2, Common = 3, etc.  This project will extend existing Open Zeppelin governance solution to ERC1155 in such a way as to weight voting power per ERC1155 token identities.
 
-Example:
+LG and LGy Token structure:
 
 Loci GLOBAL (LG) tokens represent voting power held by Loci associates for on-chain governance of mutual property assets.  The DAO distributes two classes of voting power--350,000 LGY founder shares with 35% of voting power and 440,650,000 LGC common shares with 65% of voting power.
 
-    440,650,000 LGC as ERC1155 65% voting power
-        350,000 LGY as ERC1155 35% voting power
+    440,650,000 LG as ERC1155 65% voting power
+        350,000 LGy as ERC1155 35% voting power
     -----------
     441,000,000 LG  as ERC20
 
