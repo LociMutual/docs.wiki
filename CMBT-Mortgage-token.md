@@ -2,7 +2,7 @@ Loci Mutual finances mutual property acquisitions with the proceeds from Loci Be
 
 Mutual DAO property includes the following categories of assets:
 
-* Fiat bank deposits and crypto tokens
+* USD bank deposits and crypto tokens
 * Commercial software and IP 
 * Commercial residential real estate
 
