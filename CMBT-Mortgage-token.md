@@ -20,6 +20,8 @@ Loci Bells featuring daily growth are registered in three unique tranches the su
 * 60LB 30% of whole note face value
 * 90LB 20% of whole note face value 
 
+Bells hold a terminal Call Date three years following registration. Loci Bells are also subject to Call by the DAO each 30, 60, or 90 days according to tranche, but no more frequently ensuring new holders a minimum days of growth before DAO repayment for a non-growth instrument LUSD. 
+
 ## Discover active real estate opportunities
 
 [CASATX](https://www.facebook.com/media/set/?set=a.2505415349590293&type=3) -- Casa Cascade is a commercial single family property acquired to rent<br>
