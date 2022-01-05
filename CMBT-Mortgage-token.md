@@ -3,8 +3,10 @@ Loci Mutual finances **mutual property** acquisitions with the proceeds from Loc
 Mutual DAO property includes the following categories of assets:
 
 * USD bank deposits and crypto tokens
-* Commercial software and IP 
+* Commercial software and IP featuing DAO tools and smart contracts
 * Commercial residential real estate
+* Commercial auto properties featuring auto fleets and dealer software
+* Commercial food distribution properties including software businesses and real estate
 
 Each property category is owned mutually by the DAO, but acts as collateral for a particular Loci CMBT indebtedness. 
 
