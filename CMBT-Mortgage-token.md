@@ -24,14 +24,14 @@ Bells hold a terminal Call Date three years following registration. Loci Bells a
 
 ## Discover active real estate opportunities
 
-Loci Home tokens grow principal daily, financing startup activities and mutual property acquisitions short term<br>
+Loci Home tokens grow principal daily, financing startup activities and mutual property acquisitions short term<br><br>
 **Coupon rate * Ticker Symbol <br>**
 * 7.00%   30LBHOME20250211<br>
 * 9.50%   60LBHOME20250211<br>
 * 12.0%   90LBHOME20250211<br>
 
 
-[CASATX](https://www.facebook.com/media/set/?set=a.2505415349590293&type=3) -- Casa Cascade is a commercial single family property acquired to rent<br>
+[CASATX](https://www.facebook.com/media/set/?set=a.2505415349590293&type=3) -- Casa Cascade is a commercial single family property acquired during 2021 at a discount to market value to hold long term for capital appreciation and income<br>
 
 **Coupon rate * Ticker Symbol <br>**
 * 2.00%   30LBCASATX20240215<br>
