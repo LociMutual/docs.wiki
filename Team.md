@@ -10,6 +10,6 @@ Eric and Jason united in a quest to uncover decentralized solutions for the basi
 [Jason Willard](https://www.linkedin.com/in/jkw-iii/). Project leader, real estate developer, accountant.
 
 
-# [LG](https://github.com/BrazosCC/docs/wiki/Governance-Token:-LG) is available on the Ethereum mainnet
+# [LG](https://github.com/BrazosCC/docs/wiki/Governance-Token:-LG) is now being tested on the Rinkeby Test network and will be available on the Ethereum mainnet beginning January 11, 2022 unless technically delayed. 
 
 # [Skale.network](https://skale.network) is the scheduled L2 network provider for Loci CMBTs
