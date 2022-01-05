@@ -2,16 +2,20 @@
 
 DAO systems and token liquidity require back-office expertise and services:
 * Engineering, media teams, infrastructure <br>
-* Real estate production <br>
 * Local cashiers and DAO treasury <br>
 * Liquidity pool administration <br>
 
 ## Mutual property communities are built routinely with passion: <br>
-* Community hosts: regionally focused directors who build community with passion. <br>
-* Investor educators: language and cultural specialists learn to share Loci Mutual under any Sun. <br>
-* Loci Trainers: hands on technologists are curious and happy to teach others, they help with localization too. <br>
-* Mutual Scouts: real estate pros help discover off-market property for DAO acquisition.<br>
-* Media strategist and producers: story tellers are key to helping communities discover Loci Mutual benefits. <br>
+* Community hosts: regionally focused directors who build community with passion <br>
+* Investor educators: language and cultural specialists learn to share Loci Mutual <br>
+* Trainers: hands on technologists are curious and happy to teach others, they help with localization too <br>
+* Scouts: real estate pros help discover off-market property for DAO acquisition<br>
+* Strategist and creative production: story tellers are key to building community<br>
+
+# Industry directors drive Loci growth: Housing, Auto, and Food
+* Loci Home: commercial residential real estate owned for rent income long term <br>
+* Loci Auto: commercial transportation properties owned for lease income long term <br>
+* Loci Food: commercial food distribution to local DAO communities <br>
 
 
 
