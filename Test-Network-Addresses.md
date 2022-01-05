@@ -1,4 +1,4 @@
-Multi-class LG is now deployed on Rinkeby test net.
+Multi-class LG is now deployed to the Rinkeby test network.
 
 
 
