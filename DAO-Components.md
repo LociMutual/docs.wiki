@@ -8,7 +8,7 @@ The DAO components include:
 > * Delaware charitable corporation, guarantor of DAO indebtedness, mutual owner of DAO property
 > * Guardian SPE, holds DAO ownership in trust for mutual associates
 
-* A private Co-trustee formed to hold Loci Mutual regulatory opinions, and to indemnify mutual directors, managers, and associates
+* A private Co-trustee is the source of Loci Mutual legal opinions, and indemnifies all mutual directors, managers, and associates
 
 ## Mutual infrastructure
 * Private and open source software owned beneficially by Loci Mutual
