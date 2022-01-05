@@ -16,7 +16,7 @@ Governance token owners direct DAO assets and reinvest all gains. All DAO cash n
 1. Create a private wallet at Metamask.io
 1. Use Loci Mutual d-apps securely and privately beginning January 11, 2022:
 * > Mint [Loci USD](https://github.com/BrazosCC/docs/wiki/Stable-Token:-LUSD) with USDC, USDT or DAI
-* > Acquire LG at auction with ETH, USDC, USDT and DAI
+* > Acquire [LG tokens] (https://github.com/BrazosCC/docs/wiki/Mutual-Governance:-LG-token) at auction with ETH, USDC, USDT and DAI
 * > Swap LUSD for real estate tokens
 
 
