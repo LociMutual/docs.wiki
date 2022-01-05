@@ -17,7 +17,7 @@ Individual owners will direct DAO mutual assets and reinvest earnings for mutual
 1. Use Loci Mutual d-apps securely and privately beginning January 11, 2022:
 * > Mint [Loci USD](https://github.com/BrazosCC/docs/wiki/Stable-Token:-LUSD) with USDC, USDT or DAI
 * > Acquire [LG tokens](https://github.com/BrazosCC/docs/wiki/Mutual-Governance:-LG-token) at auction for LUSD, ETH, USDC, USDT and DAI
-* > Swap LUSD for [real estate tokens](https://github.com/BrazosCC/docs/wiki/Real-Estate-Tokens)
+* > Swap LUSD for [real estate token](https://github.com/BrazosCC/docs/wiki/Real-Estate-Tokens) growth long term
 
 
 ## Mission: expand access to cost-effecitive Texas housing while building a mutual ownership economy
