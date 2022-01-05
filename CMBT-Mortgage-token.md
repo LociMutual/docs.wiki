@@ -1,12 +1,18 @@
-Loci Mutual owns property securing each type of Loci CMBT. 
+Loci Mutual finances mutual property acquisitions with the proceeds from Loci Bells, a secured indebtedness of the DAO corporate Borrower, and guaranteed to be repaid by the DAO mutual owner, a charitable corporation. 
 
-Mutual property includes the following categories of assets:
+Mutual DAO property includes the following categories of assets:
 
-* Fiat bank deposits and crypto tokens (LUSD)
-* Commercial software and IP (Loci Bells: 30LB, 60LB, 90LB)
-* Commercial residential real estate (Loci Bells: 30LB, 60LB, 90LB)
+* Fiat bank deposits and crypto tokens
+* Commercial software and IP 
+* Commercial residential real estate
 
-Each category of property serves as collateral for a particular Loci CMBT. 
+Each property category is owned mutually, but serves as collateral for a particular Loci CMBT. 
+
+Loci CMBT are standardized debt instruments secured by note, commercial deed of trust, DAO regulatory agreement, equity pledge, and mutual repayment performance guaranty by the DAO. 
+
+CMBTs are bond-like, bearing $1 face value, an annual coupon rate of daily compounding growth, and bear a terminal repayment date three years following their initial registration. 
+
+CMBTs are available for use in two forms: non-growth instruments swappable for a particular type of collateral at initial mint (i.e. USDC/T) and fixed growth instruments secured by a particular long-lived asset or portfolio of assets like software or real estate. 
 
 ## Discover active real estate opportunities
 
