@@ -15,6 +15,6 @@ In the Middle East we aim to support local cashiers in these regions:
 * Egypt: Loci EGP<br>
 * KSA: Loci SAR<br>
 * Iraq: Loci dinar<br>
-* UAE: Loci riyal<br>
+* UAE: Loci AED<br>
 
 In all cases, Loci instruments will be on-chain tokens with a treasury secured both decentrally and with semi-autonomous cashiers collecting and delivering fiat spending power on demand. 
