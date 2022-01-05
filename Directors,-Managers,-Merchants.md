@@ -12,7 +12,7 @@ DAO systems and token liquidity require back-office expertise and services:
 * Scouts: real estate pros help discover off-market property for DAO acquisition<br>
 * Strategist and creative production: story tellers are key to building community<br>
 
-# Directors drive mutual DAO growth by industry: Housing, Auto, and Food
+## Directors drive mutual DAO growth by industry: Housing, Auto, and Food
 * Loci Home: commercial residential real estate owned for rent income long term <br>
 * Loci Auto: commercial transportation properties owned for lease income long term <br>
 * Loci Food: commercial food distribution to local DAO communities <br>
