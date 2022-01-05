@@ -1,0 +1,1 @@
+Loci Mutual is RE-writing how real estate is owned, operated, and financed long term by executing its mission daily: expand access to cost-effective housing and good food. 
