@@ -20,7 +20,7 @@ Individual owners will direct DAO mutual assets and reinvest earnings for mutual
 * > Swap LUSD for [real estate token](https://github.com/BrazosCC/docs/wiki/Real-Estate-Tokens) growth long term
 
 
-## Mission: expand access to cost-effecitive Texas housing while building a mutual ownership economy
+## Mission: expand access to cost-effecitive housing, good food, and transportion by building a mutual ownership economy
 
 Loci Mutual is devoted to the mutual owner ecosystem of associates expanding use of Loci USD, expanding access to cost-effective housing: residents paying rent with LUSD, patrons spending LUSD with merchants, merchants collecting LUSD from patrons, individual owners selling real estate to the DAO for LUSD, and stable coin investors swapping LUSD for real estate tokens.
 
