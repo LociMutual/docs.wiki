@@ -19,7 +19,7 @@ DAO systems and token liquidity require back-office expertise and services:
 * Loci Auto: commercial transportation properties owned for lease income long term <br>
 * Loci Food: commercial food distribution to local DAO communities <br>
 
-## The mutual DAO is building a mutual cashier system composed of commercial, non-bank merchants to serve Loci associates across all industry groups:
+## The mutual DAO is building a cashiering system composed of commercial, non-bank merchants to serve Loci associates across all industry groups:
 * Regional fiat cashiers will serve local associates seeking durable spending power
 * Super-regional crypto cashiers will serve regions using a basket of on-chain mimics of non-major fiats
 * Loci USD and other stable token cashiers will build a dynamic treasury to support participating Loci associates where they reside
