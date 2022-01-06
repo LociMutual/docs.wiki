@@ -2,6 +2,7 @@
 
 Eric and Jason united in a quest to uncover decentralized solutions for the basics of life: housing, food, and transporation. After years working in traditional finance and real estate, the pair resolved to create a gasless marketplace for non-financial spending and real estate mortgage tokens open to eveyerone everywhere.
 <br>
+<br>
 The two have worked together building Loci empathetic systems since 2016. After years of grinding through conceptualization and organization of central platform, two old birds learned a new approach utilizing modern smart contracts and the Ethereum world computer ecosystem. Today the two imagine a new way to mutually own long lived assets among residents, producers, managers, and local merchants. The ecosystem unified by a permanent stakeholder, a mutual property DAO. The multi-category DAO creates a bridge between physical property and the future.
 
 
