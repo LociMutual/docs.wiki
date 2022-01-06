@@ -1,5 +1,7 @@
 _Wanna build the mutual owner economy together? Let's get in touch. Jason's Twitter [DMs](https://twitter.com/jkw_iii) are always open._
 
+https://twitter.com/jkw_iii/status/1479199859437678593
+
 ## Semi-autonomous experts are devoted to Loci Associates and mutual owners
 
 DAO systems and token liquidity require back-office expertise and services:
