@@ -33,4 +33,4 @@ Loci mutual owners engage the DAO in 4 fundamental ways:
 * Stake: mutual owners stake capital for mutual returns creating liquidity pools for the benefit of participants
 * Live mutually: grow individual property and mutual equity with a secured mutual property lease
 
-## Semi-autonomous [regional directors](https://github.com/LociMutual/docs/wiki/Directors,-Managers,-Merchants) manage DAO cashiers and treasury earning LG and LUSD for their contribution to the DAO
+## Semi-autonomous [regional directors](https://github.com/LociMutual/docs/wiki/Directors,-Managers,-Merchants-and-Cashiers) manage DAO cashiers and treasury earning LG and LUSD for their contribution to the DAO
