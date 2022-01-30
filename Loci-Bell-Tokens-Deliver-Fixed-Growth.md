@@ -53,20 +53,20 @@ Each contract corresponding to a particular CMBT will have a unique contract add
 * $1 LUSD, 7.00% * 90LBCASATX20240215<br>
 <br>
 
-## Discover active software opportunities
+## Discover active web3 properties
 
-Loci Bells are software secured mortgage tokens. Each day, Loci Bells grow token principal tax-deferred.
+web3 secured Loci Bells have a secured interest in the fee income of the Loci DAO. Each day, Loci Bells grow token principal tax-deferred.
 
-111 million $1 face value ($1 LUSD) Loci Bells were initially originated on June 11, 2021 in 3 tranches by the mutual borrower. Initially, Loci Mutual collected approximately 105 million of the Bells as proceeds for selling the Loci Bell software assets to the mutual borrower.
+111 million $1 face value ($1 LUSD) web3 Loci Bells were originated on June 11, 2021. Loci Mutual collected approximately 105 million Bells as proceeds from the sale of the Loci IP Assets (web3 assets) to the DAO borrower.
 
-The 111 million Loci Bells were originated in three tranches, each with a unique coupon rate of growth.<br>
+Web3 secured  Loci Bells are available in three tranches. Each Loci Bell has a unique smart contract which parallels a conventional agreement among the DAO principals: Borrower, Property Grantor, and Guarantor.<br>
 <br>
 **Coupon rate * Ticker Symbol<br>**
 * $1 LUSD, 6.00% * 30LB20240611<br>
 * $1 LUSD, 8.00% * 60LB20240611<br>
 * $1 LUSD, 10.0% * 90LB20240611<br>
 <br>
-Each smart contract corresponding to Loci Bells will have a unique contract address as well. 
+
 
 
 
