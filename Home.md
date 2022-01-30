@@ -6,7 +6,7 @@ Compare the mutual DAO with traditional segregated ownership of income producing
 
 * DAO avoids ad valorem property taxes and tax on material
 * limit federal tax liabilities through mutual ownership and parallel mission alignment
-* eliminate DAO principal and interest expense (cash) using growth tokens [Loci Bells](https://github.com/LociMutual/docs/wiki/CMBT-Mortgage-token)
+* eliminate DAO principal and interest expense (cash) using growth tokens [Loci Bells](https://github.com/LociMutual/docs/wiki/Loci-Bell-Tokens-Deliver-Fixed-Growth)
 
 Loci associates direct DAO assets and reinvest earnings for mutual DAO participants durably. All DAO cash net of expense and liquidity reserves is reinvested to acquiring additional mutual property for [Loci GLOBAL (LG)](https://github.com/LociMutual/docs/wiki/Mutual-Governance:-LG-token) owners and DAO assocaites long term.
 
