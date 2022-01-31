@@ -62,9 +62,9 @@ web3 secured Loci Bells have a secured interest in the fee income of the Loci DA
 Web3 secured  Loci Bells are available in three tranches. Each Loci Bell has a unique smart contract which parallels a conventional agreement among the DAO principals: Borrower, Property Grantor, and Guarantor.<br>
 <br>
 **Coupon rate * Ticker Symbol<br>**
-* $1 LUSD, 6.00% * 30LB20240611<br>
-* $1 LUSD, 8.00% * 60LB20240611<br>
-* $1 LUSD, 10.0% * 90LB20240611<br>
+* $1 LUSD, 6.00% * 30LBW320240611<br>
+* $1 LUSD, 8.00% * 60LBW320240611<br>
+* $1 LUSD, 10.0% * 90LBW320240611<br>
 <br>
 
 
